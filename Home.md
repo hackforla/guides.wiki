@@ -30,4 +30,4 @@
 
 ## Project One Sheet
 
-You can access our [project one sheet here]().
+You can access our [project one sheet here](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Civic-Tech-Structure-Product-One-Sheet.pdf).
