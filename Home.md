@@ -1,6 +1,6 @@
 **_DRAFT NOT YET FILLED OUT_**. -- see the [Civic Tech Index wiki](https://github.com/civictechindex/CTI-website-frontend/wiki) for a working example.
 
-# Welcome to the [REPLACE WITH YOUR WIKI NAME] Wiki!
+# Welcome to the Guides Wiki!
 
 ## Project Definition
 
@@ -8,7 +8,7 @@
 
 ## Introduction To The Project
 
-### What is [REPLACE WITH YOUR WIKI NAME]?
+### What is the Guides Team?
 
 [ADD SHORT DESCRIPTION]
 
@@ -30,4 +30,4 @@
 
 ## Project One Sheet
 
-You can access our [project one sheet here](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Civic-Tech-Structure-Product-One-Sheet.pdf).
+You can access our [project one sheet here](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Guides-Team-One-Sheet.pdf).
