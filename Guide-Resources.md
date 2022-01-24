@@ -13,6 +13,7 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 * [Ops](https://github.com/hackforla/ops/projects/2)
 * [Product Management](https://github.com/hackforla/product-management/projects/2)
 * [UI/UX](https://github.com/hackforla/UI-UX/projects/1)
+  * Design Systems - none
 * Data Science - none
 * Marketing - None
 * Revenue - None
