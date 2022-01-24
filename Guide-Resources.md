@@ -2,9 +2,9 @@ Welcome!
 
 We are creating guides that will help future HfLA volunteers at Hack for LA, and add to valuable shared documentation between all teams.
 
-To contribute:
+To contribute to guides made in your Community of Practice:
 
-- Write ideas for new guides by adding a card in the New Issue Approval column of your Community of Practice Template and Guide Board
+- Write ideas for new guides by adding a card in the New Issue Approval column
 
 - Self-assign a guide you are interested in working on from the Prioritized Backlog column, and move it to the In Progress column
 
