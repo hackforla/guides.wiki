@@ -7,8 +7,10 @@
 [The Team](The-Team)
 
 ## Information
-- [General Resources](Resources)
-- [Guide Resources](Guide-Resources)
+[General Resources](Resources)
+
+[Guide Resources](Guide-Resources)
+
 ## Our Process
 [Our Process](Our-Process)
 
