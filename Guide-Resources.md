@@ -28,6 +28,7 @@ Guide Resources:
 #### Once you are ready to write a guide
 - [How to Format a Guide - WIP](https://docs.google.com/document/d/1-8gmeC-wnfM8C8fVvmTP1BLA2WfNjKH_XJrHB1OAV6Q/edit)
 
-- [Template for draft - WIP](https://docs.google.com/document/d/1kV29V-mRPBNRRfIbYHrz05FElC02Dh6egaMANlxaZrM/copy)
+- [Template for Guide Draft - WIP](https://docs.google.com/document/d/1kV29V-mRPBNRRfIbYHrz05FElC02Dh6egaMANlxaZrM/copy)
+  - Use this template when you are writing a guide from scratch.  Make sure you store it in your community of practice Google Drive.
 
 - [Active Projects List](https://github.com/hackforla/product-management/issues/321)
