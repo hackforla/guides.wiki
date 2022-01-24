@@ -14,6 +14,8 @@ Guide Resources:
   - Search for a guide by using this global project board.  The Guides team uses this board to track progress of all the guides
 
 ### Instructions for how to work with Guides
+
+#### Where to start
 - [How to Gather Examples 
 & Interview Teams](https://docs.google.com/presentation/d/1gkPpgnOPv7lBckoLic3HAA7z_IkeTnCw9ImQp9hkujM/edit)
 
@@ -21,10 +23,10 @@ Guide Resources:
 
 - [How to Peer Review a Guide (PM/UX CoP presentation)](https://docs.google.com/presentation/d/1srOj8VsNfIdqQK5fH2hxTrSA7JJ94APnoYoghAa09pM/edit?usp=sharing)
 
-
 - [How to Work on an Unfinished Guide (PM CoP presentation)](https://docs.google.com/presentation/d/1SEGphLSuZDkYZLtlST5oANdL_tbKepTBABzs3kxUo8U/edit?usp=sharing)
 
-- [Formatting your draft - WIP](https://docs.google.com/document/d/1-8gmeC-wnfM8C8fVvmTP1BLA2WfNjKH_XJrHB1OAV6Q/edit)
+#### Once you are ready to write a guide
+- [How to Format a Guide - WIP](https://docs.google.com/document/d/1-8gmeC-wnfM8C8fVvmTP1BLA2WfNjKH_XJrHB1OAV6Q/edit)
 
 - [Template for draft - WIP](https://docs.google.com/document/d/1kV29V-mRPBNRRfIbYHrz05FElC02Dh6egaMANlxaZrM/copy)
 
