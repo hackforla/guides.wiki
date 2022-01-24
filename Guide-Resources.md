@@ -32,3 +32,4 @@ Guide Resources:
   - Use this template when you are writing a guide from scratch.  Make sure you store it in your community of practice Google Drive.
 
 - [Active Projects List](https://github.com/hackforla/product-management/issues/321)
+  - This issue is where we store the list of active projects.  Make sure that when you survey projects to recheck this issue to make sure you have the most current list.
