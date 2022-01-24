@@ -8,7 +8,7 @@
 
 ## Information
 - [General Resources](Resources)
-- [Guide Resources](Guide-Resources
+- [Guide Resources](Guide-Resources)
 ## Our Process
 [Our Process](Our-Process)
 
