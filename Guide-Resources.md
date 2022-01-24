@@ -11,7 +11,9 @@ To contribute to guides made in your Community of Practice:
 
 Guide Resources:
 - [Tracker across all Communities of Practice](https://github.com/orgs/hackforla/projects/3)
+  - Search for a guide by using this global project board.  The Guides team uses this board to track progress of all the guides
 
+### Instructions for how to work with Guides
 - [How to Gather Examples 
 & Interview Teams](https://docs.google.com/presentation/d/1gkPpgnOPv7lBckoLic3HAA7z_IkeTnCw9ImQp9hkujM/edit)
 
