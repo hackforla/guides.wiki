@@ -1,10 +1,6 @@
 # Welcome! 
 We are creating guides that will help future HfLA volunteers at Hack for LA and add to valuable shared documentation between all teams.
 
-### To contribute to guides made in your Community of Practice:
-- Write ideas for new guides by adding a card in the New Issue Approval column
-- Self-assign a guide you are interested in working on from the Prioritized Backlog column, and move it to the In Progress column
-
 
 #### Guide Resources:
 - [Tracker across all Communities of Practice](https://github.com/orgs/hackforla/projects/3)
@@ -21,6 +17,9 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 - [How to Peer Review a Guide (PM/UX CoP presentation)](https://docs.google.com/presentation/d/1srOj8VsNfIdqQK5fH2hxTrSA7JJ94APnoYoghAa09pM/edit?usp=sharing)
 
 - [How to Work on an Unfinished Guide (PM CoP presentation)](https://docs.google.com/presentation/d/1SEGphLSuZDkYZLtlST5oANdL_tbKepTBABzs3kxUo8U/edit?usp=sharing)
+
+- How to recommend a new guide
+  - Write ideas for new guides by adding a card in the New Issue Approval column of your Community of Practice Board
 
 #### Once you are ready to write a guide
 - [How to Format a Guide - WIP](https://docs.google.com/document/d/1-8gmeC-wnfM8C8fVvmTP1BLA2WfNjKH_XJrHB1OAV6Q/edit)
