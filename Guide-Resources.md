@@ -2,8 +2,21 @@
 We are creating guides that will help future HfLA volunteers at Hack for LA and add to valuable shared documentation between all teams.
 
 
-#### Guide Resources:
+### Trackers
+
+#### Global Guide Project Board
 - [Tracker across all Communities of Practice](https://github.com/orgs/hackforla/projects/3): Search for a guide by using this global project board.  The Guides team uses this board to track progress of all the guides
+
+#### Community of Practice Guide Project Boards
+[Product Management](https://github.com/hackforla/product-management/projects/2)
+[UI/UX](https://github.com/hackforla/UI-UX/projects/1)
+[Ops](https://github.com/hackforla/ops/projects/2)
+[Admin](https://github.com/hackforla/admin/projects/1)
+Data Science - none
+[Engineering](https://github.com/hackforla/engineering/projects/4)
+Revenue - None
+Marketing - None
+
 
 ### Instructions for how to work with Guides
 
