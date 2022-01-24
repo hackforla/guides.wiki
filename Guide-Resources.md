@@ -16,7 +16,9 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 
 - [How to Peer Review a Guide (PM/UX CoP presentation)](https://docs.google.com/presentation/d/1srOj8VsNfIdqQK5fH2hxTrSA7JJ94APnoYoghAa09pM/edit?usp=sharing)
 - [How to Work on an Unfinished Guide (PM CoP presentation)](https://docs.google.com/presentation/d/1SEGphLSuZDkYZLtlST5oANdL_tbKepTBABzs3kxUo8U/edit?usp=sharing)
-- How to recommend a new guide: Write ideas for new guides by adding a card in the New Issue Approval column of your Community of Practice Board
+- How to suggest a new guide: 
+  - Check the Guide Tracker to make sure no one has started it (it could be on a different community of practice)
+  - Write an idea for new guides by adding a card in the New Issue Approval column of your Community of Practice Board
 
 #### Once you are ready to write a guide
 - [How to Format a Guide - WIP](https://docs.google.com/document/d/1-8gmeC-wnfM8C8fVvmTP1BLA2WfNjKH_XJrHB1OAV6Q/edit)
