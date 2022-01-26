@@ -10,10 +10,10 @@
 
 ### What is the Guides Team?
 
-[ADD SHORT DESCRIPTION]
+[The Guides Team is a group of people dedicated to managing and creating automated processes for the guides from the different Communities of Practice in Hack For LA]
 
 ### Why do it? 
-[ADD SHORT WHY]
+[The Guides Team manage guides in order to help both Hack For LA volunteers and members of the public find necessary resources they need to do a practice]
  
 ### Hasn't it been done already?
 [ADD SHORT ...]
