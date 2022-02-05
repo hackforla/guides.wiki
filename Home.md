@@ -31,3 +31,6 @@ The Guides Team manage guides in order to help both Hack For LA volunteers and a
 ## Project One Sheet
 
 You can access our [project one sheet here](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Guides-Team-One-Sheet.pdf).
+
+## How to find Guides
+You can search the [Guides Tracker Project Board](https://github.com/orgs/hackforla/projects/3) to see all Guides currently in progress and the resources for them
