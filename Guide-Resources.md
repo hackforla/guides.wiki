@@ -35,6 +35,8 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 #### Once you are ready to write a guide
 - [How to Format a Guide - WIP](https://docs.google.com/document/d/1-8gmeC-wnfM8C8fVvmTP1BLA2WfNjKH_XJrHB1OAV6Q/edit)
   - [Template for Guide Draft - WIP](https://docs.google.com/document/d/1kV29V-mRPBNRRfIbYHrz05FElC02Dh6egaMANlxaZrM/copy): Use this template when you are writing a guide from scratch.  Make sure you store it in your community of practice Google Drive.
+- [How to Add Screenshots and Graphics in Guides](https://docs.google.com/document/d/1OyPfKqUU7ZinhjMoRmsXywyZfME_Oo_hpC2Zdxlb310/edit)
+  - If you want to suggest changes to this guide, please reopen this issue: [How to Add Screenshots and Graphics to your Guide](https://github.com/hackforla/UI-UX/issues/92)
 
 #### Tools to help you connect with projects
 - [Active Projects List](https://github.com/hackforla/product-management/issues/321): This issue is where we store the list of active projects.  Make sure that when you survey projects to recheck this issue to make sure you have the most current list.
