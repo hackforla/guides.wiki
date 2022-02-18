@@ -8,7 +8,6 @@ The Hack for LA Guides project is creating guides and templates from the effecti
 ## Introduction To The Project
 
 ### What is the Guides Team?
-
 The Guides Team is a group of people dedicated to managing and creating automated processes for the guides from the different Communities of Practice in Hack For LA
 
 ### Why do it? 
@@ -17,19 +16,26 @@ The Guides Team manage guides in order to help both Hack For LA volunteers and a
 ### Hasn't it been done already?
 We have surveyed many Civic Tech organizations, from 18F to Code for America.  They all have some guides, but none have a comprehensive set.
   
-
 ### So how is this different?
  We aim to create a set of tactical guides with practical examples from real projects.  Ideally you would take guidance, from working projects.  Meaning, guidance without proof that it's coming from a successful example is less valuable than one that you can see working.  For instance, people often reference practices at companies like eBay, Amazon, Google, etc.  As evidence for the quality of the practice.
-
-## Guiding Objectives
 
 ### What are our guiding objectives?
 Make guidance so simple to follow that even a total novice can do the practice effectively.
 Work with people who are doing the practice to understand what works and what does not.
 
-
 ## Project One Sheet
 You can access our [project one sheet here](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Guides-Team-One-Sheet.pdf).
 
-## Resources for Guides at Hack for LA
-https://github.com/hackforla/guides/wiki/Guide-Resources
+### FAQ
+- How is a Guide Made?
+- What is a Guide
+  - A document with step-by-step instructions and examples of how to do a process or practice
+- What is the difference between Process and Practice?
+  - A Process has a defined set of instructions for how to execute something from beginning to end.
+    - Example: [Setting up and Deleting Slack Reminders for your project](https://docs.google.com/document/d/1YxwE3Edz7xXPVZ156wbIaPlQj7UUssIWN-ctTqbBilE/preview)
+  - A Practice is a set of guidance and examples for how to organize something. Each team who uses the practice will execute it differently from the others that come before, as the needs of their project dictate.
+    - Example: Setting up a Research Plan
+- [Where can I find instructions for working on Guides](Guide-Resources#instructions-for-how-to-work-with-guides)
+- Where can I find Hack for LA Guides now
+  - Work in progress issues for guides can be found on the [Guides Tracker](https://github.com/orgs/hackforla/projects/3)
+  - Guides Tracker column for [Guides that are almost done](https://github.com/orgs/hackforla/projects/3#column-16709704)
