@@ -14,9 +14,9 @@ Each of the resources below can be considered a work-in-progress. These resource
 1. Open this [link](https://github.com/hackforla/guides/issues/new?assignees=&labels=p-feature%3A+guidance%2C+role%3A+Product%2C+size%3A+1pt&template=first-issue-for-new-members.md&title=Onboarding%3A+%5BNAME+HERE%5D) and change the parts in brackets "[ ]" with your name
 2. Submit the issue
 3. Self Assign the issue
-4. Add it to project board
-5. Move it to In progress column
-6. Provide weekly updates using this template
+4. Add the issue to the project board
+5. Move the issue to the In progress column
+6. Provide weekly updates (in comments at the bottom of your issue) using this template
    ```
    Please provide update
    1. Progress: 
