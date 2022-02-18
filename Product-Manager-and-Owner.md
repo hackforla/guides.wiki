@@ -17,14 +17,14 @@ Each of the resources below can be considered a work-in-progress. These resource
 4. Add it to project board
 5. Move it to In progress column
 6. Provide weekly updates using this template
-```
-Please provide update
-1. Progress: 
-2. Blockers: 
-3. Availability:
-4. ETA: 
-5. Pictures (if necessary): 
-```
+   ```
+   Please provide update
+   1. Progress: 
+   2. Blockers: 
+   3. Availability:
+   4. ETA: 
+   5. Pictures (if necessary): 
+   ```
 <details>
 <summary>How to fill out the template</summary>
 Please provide update
