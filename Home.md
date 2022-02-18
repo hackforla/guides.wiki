@@ -40,7 +40,7 @@ You can access our [project one sheet here](https://github.com/hackforla/product
   - The is published on our website 
 - You can look at our comprehensive slide presentation on how to start working on a guide: [How to Gather Examples & Interview Teams (WIP)](https://docs.google.com/presentation/d/1gkPpgnOPv7lBckoLic3HAA7z_IkeTnCw9ImQp9hkujM/edit)
 
-#### What is the difference between Process and Practice?
+#### What is the difference between a Process and Practice?
 - A Process has a defined set of instructions for how to execute something from beginning to end.
   - Example: [Setting up and Deleting Slack Reminders for your project](https://docs.google.com/document/d/1YxwE3Edz7xXPVZ156wbIaPlQj7UUssIWN-ctTqbBilE/preview)
 - A Practice is a set of guidance and examples for how to organize something. Each team who uses the practice will execute it differently from the others that come before, as the needs of their project dictate.
