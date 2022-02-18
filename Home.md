@@ -34,7 +34,7 @@ You can access our [project one sheet here](https://github.com/hackforla/product
   - A Process has a defined set of instructions for how to execute something from beginning to end.
     - Example: [Setting up and Deleting Slack Reminders for your project](https://docs.google.com/document/d/1YxwE3Edz7xXPVZ156wbIaPlQj7UUssIWN-ctTqbBilE/preview)
   - A Practice is a set of guidance and examples for how to organize something. Each team who uses the practice will execute it differently from the others that come before, as the needs of their project dictate.
-    - Example: Setting up a Research Plan
+    - Example: [Setting up a Research Plan](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/preview)
 - [Where can I find instructions for working on Guides](Guide-Resources#instructions-for-how-to-work-with-guides)
 - Where can I find Hack for LA Guides now
   - Work in progress issues for guides can be found on the [Guides Tracker](https://github.com/orgs/hackforla/projects/3)
