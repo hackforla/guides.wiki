@@ -38,7 +38,8 @@ You can access our [project one sheet here](https://github.com/hackforla/product
 - A Practice is a set of guidance and examples for how to organize something. Each team who uses the practice will execute it differently from the others that come before, as the needs of their project dictate.
     - Example: [How to Write a Research Plan](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/preview)
 
-#### [Where can I find instructions for working on Guides](Guide-Resources#instructions-for-how-to-work-with-guides)
+#### Where can I find instructions for working on Guides
+- On our [Guide Resources](Guide-Resources#instructions-for-how-to-work-with-guides) page
 
 #### Where can I find Hack for LA Guides now
   - Work in progress issues for guides can be found on the [Guides Tracker](https://github.com/orgs/hackforla/projects/3)
