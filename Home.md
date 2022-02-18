@@ -3,8 +3,7 @@
 # Welcome to the Guides Wiki!
 
 ## Project Definition
-
-[ADD DEFINITION]
+The Hack for LA Guides project is creating guides and templates from the effective practices that HfLA has developed and iterated from our projects. HfLA Guides aim to share replicable processes and practices from Engineering, UI/UX, Product Management, Data Science, Marketing Fundraising, DevOps, Admin, and Professional Development. The project seeks to further grow HfLA’s peer learning and iterative culture, and ultimately improve outcomes for the entire civic tech ecosystem. 
 
 ## Introduction To The Project
 
