@@ -12,11 +12,11 @@ Each of the resources below can be considered a work-in-progress. These resource
 
 ### First Issue you will work on 
 1. Open this [link](https://github.com/hackforla/guides/issues/new?assignees=&labels=p-feature%3A+guidance%2C+role%3A+Product%2C+size%3A+1pt&template=first-issue-for-new-members.md&title=Onboarding%3A+%5BNAME+HERE%5D) and change the parts in brackets "[ ]" with your name
-1. Submit the issue
-1. Self Assign the issue
-1. Add it to project board
-1. Move it to In progress column
-1. Provide weekly updates using this template
+2. Submit the issue
+3. Self Assign the issue
+4. Add it to project board
+5. Move it to In progress column
+6. Provide weekly updates using this template
 ```
 Please provide update
 1. Progress: 
@@ -34,6 +34,7 @@ Please provide update
 4. ETA: "When do you expect this issue to be completed?"
 5. Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
 </details>
+7. Review your notes with the team at team meetings.
 
 ### Second Issue
 6. Review the [Project Board](https://github.com/hackforla/guides/projects/1) and the [Product Management issues available on that board](https://hackforla/guides/projects/1?card_filter_query=label%3A%22role%3A+product%2Fproject+mgmt%22) to identify an actionable backlog item.
