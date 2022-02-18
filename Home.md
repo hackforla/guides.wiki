@@ -27,6 +27,9 @@ Work with people who are doing the practice to understand what works and what do
 You can access our [project one sheet here](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Guides-Team-One-Sheet.pdf).
 
 ### FAQ
+#### What is a Guide
+  - A document with step-by-step instructions and examples of how to do a process or practice
+
 #### How is a Guide Made?
 - Overview
   - Volunteers and organization leads identify questions people have about how to do things on Hack for LA projects
@@ -36,10 +39,6 @@ You can access our [project one sheet here](https://github.com/hackforla/product
   - The guide gets leadership review
   - The is published on our website 
 - You can look at our comprehensive slide presentation on how to start working on a guide: [How to Gather Examples & Interview Teams (WIP)](https://docs.google.com/presentation/d/1gkPpgnOPv7lBckoLic3HAA7z_IkeTnCw9ImQp9hkujM/edit)
-
-
-#### What is a Guide
-  - A document with step-by-step instructions and examples of how to do a process or practice
 
 #### What is the difference between Process and Practice?
 - A Process has a defined set of instructions for how to execute something from beginning to end.
