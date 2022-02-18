@@ -6,7 +6,7 @@ Each of the resources below can be considered a work-in-progress. These resource
 
 3. This [Software Development Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) is a sample of what the process is generally like at Hack for LA and each project is different. 
 
-4. Review our [Milestones](.
+4. Review our [Milestones](https://github.com/hackforla/guides/milestones).
 
 5. Communicate with other product team members and leadership to discuss project priorities and strategic direction.
 
