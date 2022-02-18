@@ -16,7 +16,8 @@ Each of the resources below can be considered a work-in-progress. These resource
 3. Self Assign the issue
 4. Add the issue to the project board
 5. Move the issue to the In progress column
-6. Provide weekly updates (in comments at the bottom of your issue) using this template
+6. Let us know when you have completed these steps by posting in the #guides Slack channel
+7. Provide weekly updates (in comments at the bottom of your issue) using this template
    ```
    Please provide update
    1. Progress: 
@@ -35,7 +36,7 @@ Each of the resources below can be considered a work-in-progress. These resource
    ETA: "When do you expect this issue to be completed?"
    Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
    </details>
-7. Review your notes with the team at team meetings.
+8. Review your notes with the team at team meetings.
 
 ### Second Issue
 6. Review the [Project Board](https://github.com/hackforla/guides/projects/1) and the [Product Management issues available on that board](https://hackforla/guides/projects/1?card_filter_query=label%3A%22role%3A+product%2Fproject+mgmt%22) to identify an actionable backlog item.
