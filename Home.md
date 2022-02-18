@@ -33,4 +33,4 @@ Work with people who are doing the practice to understand what works and what do
 You can access our [project one sheet here](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Guides-Team-One-Sheet.pdf).
 
 ## Resources for Guides at Hack for LA
-
+https://github.com/hackforla/guides/wiki/Guide-Resources
