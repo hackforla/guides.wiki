@@ -25,15 +25,16 @@ Each of the resources below can be considered a work-in-progress. These resource
    4. ETA: 
    5. Pictures (if necessary): 
    ```
-<details>
-<summary>How to fill out the template</summary>
-Please provide update
-1. Progress: "What is the current status of your project? What have you completed and what is left to do?"
-2. Blockers: "Difficulties or errors encountered."
-3. Availability: "How much time will you have this week to work on this issue?"
-4. ETA: "When do you expect this issue to be completed?"
-5. Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
-</details>
+   <details>
+   <summary>How to fill out the template</summary>
+   
+   Please provide update
+   Progress: "What is the current status of your project? What have you completed and what is left to do?"
+   Blockers: "Difficulties or errors encountered."
+   Availability: "How much time will you have this week to work on this issue?"
+   ETA: "When do you expect this issue to be completed?"
+   Pictures (if necessary): "Add any pictures that will help illustrate what you are working on."
+   </details>
 7. Review your notes with the team at team meetings.
 
 ### Second Issue
