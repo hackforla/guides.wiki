@@ -11,11 +11,12 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 
 1. Read [Introduction to the Project](https://github.com/hackforla/guides/wiki) if you haven't already read it.  
 1. Join the [#Guides](https://hackforla.slack.com/archives/C028T9XU9S5) Slack channel and introduce yourself.
-1. Slack our PM [INSERT PM NAME HERE](https://hackforla.slack.com/team/SLACK-MEMBER-ID-FOR-PM) with your Gmail address.
-1. Accept your Google Drive invite to access the [shared folder](Ihttps://drive.google.com/drive/folders/1LAE_-KUd72u7vTBOTwU1Rz83rTCbeWB_?usp=sharing).
+1. Slack our PM [Bukki](https://hackforla.slack.com/team/U02617GM7QX) with your Gmail address.
+1. Accept the Google Calendar invite
+Accept your Google Drive invite to access the [shared folder](Ihttps://drive.google.com/drive/folders/1LAE_-KUd72u7vTBOTwU1Rz83rTCbeWB_?usp=sharing).
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1iUZOgQwXI-6Ljh3_00_tOxFoyjjurUGnJ5lenAl1AGg/edit?usp=sharing) and inform PM after you have done so.
 1. Review the [Glossary](https://github.com/hackforla/guides/wiki/Glossary).
-1. Attend our weekly meetings on Thursdays at [INSERT MEETING TIMES].  You can find the link pinned in our slack channel.
+1. Attend our weekly meetings on M-W-F at 7:30AM PST / 4:30 PM WAT.
 
 
 ***
