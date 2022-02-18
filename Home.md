@@ -28,6 +28,15 @@ You can access our [project one sheet here](https://github.com/hackforla/product
 
 ### FAQ
 #### How is a Guide Made?
+- Overview
+  - Volunteers and organization leads identify questions people have about how to do things on Hack for LA projects
+  - Issues are Made to create a Guide and sometimes a template to go with that guide
+  - People self assign a guide and connecting with other teams to find out if they have experience/examples of doing the process or practice on their team
+  - After gathering the examples, the assignee writes up a guide, using the guides templates, on how to do it, and then tests that guide with other teams, that were identified during the gathering examples stage.
+  - The guide gets leadership review
+  - The is published on our website 
+- You can look at our comprehensive slide presentation on how to start working on a guide: [How to Gather Examples & Interview Teams (WIP)](https://docs.google.com/presentation/d/1gkPpgnOPv7lBckoLic3HAA7z_IkeTnCw9ImQp9hkujM/edit)
+
 
 #### What is a Guide
   - A document with step-by-step instructions and examples of how to do a process or practice
