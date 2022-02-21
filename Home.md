@@ -8,19 +8,19 @@ The Hack for LA Guides project is creating guides and templates from the effecti
 ## Introduction To The Project
 
 ### What is the Guides Team?
-The Guides Team is a group of people dedicated to managing and creating automated processes for the guides from the different Communities of Practice in Hack For LA
+The Guides Team is a group of people dedicated to managing the guides that were created by members of the Communities of Practice in Hack For LA
 
 ### Why do it? 
-The Guides Team manage guides in order to help both Hack For LA volunteers and anyone on the internet find necessary resources they need to do a practice
+The Guides Team manage guides in order to help both Hack For LA volunteers and anyone on the internet find the necessary resources they need to do a practice
  
 ### Hasn't it been done already?
 We have surveyed many Civic Tech organizations, from 18F to Code for America.  They all have some guides, but none have a comprehensive set.
   
 ### So how is this different?
- We aim to create a set of tactical guides with practical examples from real projects.  Ideally you would take guidance, from working projects.  Meaning, guidance without proof that it's coming from a successful example is less valuable than one that you can see working.  For instance, people often reference practices at companies like eBay, Amazon, Google, etc.  As evidence for the quality of the practice.
+ We aim to create a set of guides with practical examples from real projects. Ideally, you would take guidance, from working projects. Meaning, guidance without proof that it's coming from a successful example is less valuable than one that you can see working.  For instance, people often reference practices at companies like eBay, Amazon, Google, etc.  As evidence for the quality of the practice.
 
 ### What are our guiding objectives?
-Make guidance so simple to follow that even a total novice can do the practice effectively.
+Make guidance so simple to follow that even a total novice can do the process or practice effectively.
 Work with people who are doing the practice to understand what works and what does not.
 
 ## Project One Sheet
@@ -34,9 +34,9 @@ You can access our [project one sheet here](https://github.com/hackforla/product
 - Overview
   - Volunteers and organization leads identify questions people have about how to do things on Hack for LA projects
   - Issues are Made to create a Guide and sometimes a template to go with that guide
-  - People self assign a guide and connecting with other teams to find out if they have experience/examples of doing the process or practice on their team
+  - People self assign a guide and connect with other teams to find out if they have experience/examples of doing the process or practice on their team
   - After gathering the examples, the assignee writes up a guide, using the guides templates, on how to do it, and then tests that guide with other teams, that were identified during the gathering examples stage.
-  - The guide gets leadership review
+  - The guide gets a leadership review
   - The is published on our website 
 - You can look at our comprehensive slide presentation on how to start working on a guide: [How to Gather Examples & Interview Teams (WIP)](https://docs.google.com/presentation/d/1gkPpgnOPv7lBckoLic3HAA7z_IkeTnCw9ImQp9hkujM/edit)
 
@@ -52,3 +52,8 @@ You can access our [project one sheet here](https://github.com/hackforla/product
 #### Where can I find Hack for LA Guides now
   - Work in progress issues for guides can be found on the [Guides Tracker](https://github.com/orgs/hackforla/projects/3)
   - Guides Tracker column for [Guides that are almost done](https://github.com/orgs/hackforla/projects/3#column-16709704)
+
+#### How will Guides Authors Get Credits?
+- Authors add their names to the Guide document
+- They also include their social media addresses such as LinkedIn, GitHub, and Email
+
