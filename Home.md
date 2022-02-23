@@ -56,4 +56,5 @@ You can access our [project one sheet here](https://github.com/hackforla/product
 #### How will Guides Authors Get Credits?
 - Authors add their names to the Guide document
 - They also include their social media addresses such as LinkedIn, GitHub, and Email
+- Future feature: we plan to have a drop-down search to see all guides contributed to by a specific author.  Authors will be able to link to all the guides they worked on (can add a link to their portfolio).
 
