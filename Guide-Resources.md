@@ -10,7 +10,7 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 #### Need to understand a term we have used in our guidance?
 - [Glossary](https://github.com/hackforla/guides/wiki/Glossary)
 
-### Places where you can find Guides to work on 
+#### Places where you can find Guides to work on 
 - All the guides are assigned in Communities of Practice.  They have GitHub project boards for Guides.  See a full list of [Community of Practice Guide Project Boards here](Community-of-Practice-Guide-Project-Boards)
 
 ### Instructions for how to work with Guides
