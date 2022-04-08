@@ -1,5 +1,5 @@
 # Glossary
-Help us to know when terms to add to our Glossary by posting a comment on our [Create a Glossary issue](https://github.com/hackforla/guides/issues/88)
+Help us to know when terms to add to our Glossary by posting a comment on our [Create a Glossary issue](https://github.com/hackforla/guides/issues/103)
 
 | Term          | Alternate terms | Official Link                                                           | Description                                                                                                                                                                                                                                                                                     |
 | ------------- | --------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -13,4 +13,4 @@ Help us to know when terms to add to our Glossary by posting a comment on our [C
 | Project Board |                 |                                                                         | A place for tracking issues and project progress, usually organized using Kanban methodology                                                                                                                                                                                                    |
 | Triage        | Sort            | [Merriam Webster, 2](https://www.merriam-webster.com/dictionary/triage) | The assigning of priority order to projects on the basis of where funds and other resources can be best used, are most needed, or are most likely to achieve success                                                                                                                            |
 
-Didn't see the word you were looking for?  Help us to know when terms to add to our Glossary by posting a comment on our [Create a Glossary issue](https://github.com/hackforla/guides/issues/88)
+Didn't see the word you were looking for?  Help us to know when terms to add to our Glossary by posting a comment on our [Create a Glossary issue](https://github.com/hackforla/guides/issues/103)
