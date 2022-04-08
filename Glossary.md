@@ -1,5 +1,5 @@
 # Glossary
-Help us add terms to our Glossary by posting a comment on the [How to work on Guides Glossary: Add words](https://github.com/hackforla/guides/issues/103) issue
+Help us add terms to our Glossary by posting a comment on the [Glossary: Add words](https://github.com/hackforla/guides/issues/103) issue
 
 | Term          | Alternate terms | Official Link                                                           | Description                                                                                                                                                                                                                                                                                     |
 | ------------- | --------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
