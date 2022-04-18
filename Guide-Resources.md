@@ -35,3 +35,5 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 - [Active Projects List](https://github.com/hackforla/product-management/issues/321): This issue is where we store the list of active projects.  Make sure that when you survey projects to recheck this issue to make sure you have the most current list.
 - How to Find a Project's Slack Channel: Go to [HackforLA.org's projects page](https://www.hackforla.org/projects/) and look at each project's card, for a link to their Slack channel
 
+#### Guidance that we have yet to write that would be helpful
+- [ ] How to use all the links above (for CoP leads) to have your Community of Practice make guides
