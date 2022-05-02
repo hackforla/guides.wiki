@@ -24,6 +24,7 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 - How to suggest a new guide: 
   - Check the Guide Tracker to make sure no one has started it (it could be on a different community of practice)
   - Write an idea for new guides by adding a card in the New Issue Approval column of your Community of Practice Board
+  - Ideally the guides should be written for novices so that they are useful to all people who read them, including people from other Communities of Practice and people outside Hack for LA.
 
 #### Once you are ready to write a guide
 - [How to Format a Guide - WIP](https://docs.google.com/document/d/1-8gmeC-wnfM8C8fVvmTP1BLA2WfNjKH_XJrHB1OAV6Q/edit)
