@@ -16,12 +16,12 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 ### Instructions for how to work with Guides
 
 #### Where to start
-- [How to Gather Examples 
+1. [How to Gather Examples 
 & Interview Teams](https://docs.google.com/presentation/d/1gkPpgnOPv7lBckoLic3HAA7z_IkeTnCw9ImQp9hkujM/edit) (WIP)
-- [How to Find a Guide that is Ready to Write a Template for](https://docs.google.com/presentation/d/10VrfFJ2fy2erkCw-7qZqRoJZqbCmV-GzLrWap1aw_iQ/edit?usp=sharing) (WIP)
-- [How to Peer Review a Guide (PM/UX CoP presentation)](https://docs.google.com/presentation/d/1srOj8VsNfIdqQK5fH2hxTrSA7JJ94APnoYoghAa09pM/edit?usp=sharing)
-- [How to Work on an Unfinished Guide (PM CoP presentation)](https://docs.google.com/presentation/d/1SEGphLSuZDkYZLtlST5oANdL_tbKepTBABzs3kxUo8U/edit?usp=sharing)
-- How to suggest a new guide: 
+1. [How to Find a Guide that is Ready to Write a Template for](https://docs.google.com/presentation/d/10VrfFJ2fy2erkCw-7qZqRoJZqbCmV-GzLrWap1aw_iQ/edit?usp=sharing) (WIP)
+1. [How to Peer Review a Guide (PM/UX CoP presentation)](https://docs.google.com/presentation/d/1srOj8VsNfIdqQK5fH2hxTrSA7JJ94APnoYoghAa09pM/edit?usp=sharing)
+1. [How to Work on an Unfinished Guide (PM CoP presentation)](https://docs.google.com/presentation/d/1SEGphLSuZDkYZLtlST5oANdL_tbKepTBABzs3kxUo8U/edit?usp=sharing)
+1. How to suggest a new guide: 
   - Check the Guide Tracker to make sure no one has started it (it could be on a different community of practice)
   - Write an idea for new guides by adding a card in the New Issue Approval column of your Community of Practice Board
   - Ideally the guides should be written for novices so that they are useful to all people who read them, including people from other Communities of Practice and people outside Hack for LA.
