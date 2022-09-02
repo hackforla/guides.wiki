@@ -17,7 +17,11 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 
 #### Where to start
 1. [How to Gather Examples 
-& Interview Teams](https://docs.google.com/presentation/d/1gkPpgnOPv7lBckoLic3HAA7z_IkeTnCw9ImQp9hkujM/edit) (WIP)
+   - Part 1:
+   - Part 2:
+   - Part 3:
+   - Part 4:
+   - Part 5:
 1. [How to Find a Guide that is Ready to Write a Template for](https://docs.google.com/presentation/d/10VrfFJ2fy2erkCw-7qZqRoJZqbCmV-GzLrWap1aw_iQ/edit?usp=sharing) (WIP)
 1. [How to Peer Review a Guide (PM/UX CoP presentation)](https://docs.google.com/presentation/d/1srOj8VsNfIdqQK5fH2hxTrSA7JJ94APnoYoghAa09pM/edit?usp=sharing)
 1. [How to Work on an Unfinished Guide (PM CoP presentation)](https://docs.google.com/presentation/d/1SEGphLSuZDkYZLtlST5oANdL_tbKepTBABzs3kxUo8U/edit?usp=sharing)
