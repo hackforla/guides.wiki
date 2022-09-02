@@ -17,7 +17,7 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 
 #### Where to start
 1. [How to Gather Examples 
-   - Part 1:
+   - Part 1: [What is a Guide & Picking Your First Guide](https://docs.google.com/presentation/d/1WvHkRja7McjraE-QIjMSPluEOwBbLhFletlCYnzGLb0/edit#slide=id.g150d6ff717d_1_193)
    - Part 2:
    - Part 3:
    - Part 4:
