@@ -22,7 +22,7 @@ Make guidance so simple to follow that even a total novice can do the process or
 Work with people who are doing the practice to understand what works and what does not.
 
 ## Project One Sheet
-You can access our [project one sheet here](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Guides-Team-One-Sheet.pdf).
+You can access our [project one sheet here](https://www.hackforla.org/assets/pdfs/Guides-Team-One-Sheet.pdf).
 
 ### FAQ
 #### What is a Guide
