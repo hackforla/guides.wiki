@@ -51,6 +51,9 @@ You can access our [project one sheet here](https://www.hackforla.org/assets/pdf
   - Work in progress issues for guides can be found on the [Guides Tracker](https://github.com/orgs/hackforla/projects/3)
   - Guides Tracker column for [Guides that are almost done](https://github.com/orgs/hackforla/projects/3#column-16709704)
 
+#### Where can I find the Guides in the future
+We are working on a knowledge base for Hack for LA (not just guides).  Get a preview of how it will look here in our [Figma mockup of the Toolkit page on hackforla.org website](https://www.figma.com/proto/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=24519%3A284897&scaling=min-zoom&page-id=1548%3A1967) 
+
 #### How will Guides Authors Get Credits?
 - Authors add their names to the Guide document
 - They also include their social media addresses such as LinkedIn, GitHub, and Email
