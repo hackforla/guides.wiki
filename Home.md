@@ -58,7 +58,8 @@ You can access our [project one sheet here](https://www.hackforla.org/assets/pdf
 
 #### Where can I find the Guides in the future
 We are working on a knowledge base for Hack for LA (not just guides).  Get a preview of how it will look here in our [Figma mockup of the Toolkit page on hackforla.org website](https://www.figma.com/proto/0RRPy1Ph7HafI3qOITg0Mr/Hack-for-LA-Website?node-id=24519%3A284897&scaling=min-zoom&page-id=1548%3A1967) 
-![image](https://user-images.githubusercontent.com/37763229/201381257-286a7239-3525-49c3-b1dd-9f1afa820656.png)
+
+<img src="https://user-images.githubusercontent.com/37763229/201381257-286a7239-3525-49c3-b1dd-9f1afa820656.png" width=200px>
 
 
 #### How will Guides Authors Get Credits?
