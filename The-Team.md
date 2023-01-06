@@ -1,4 +1,7 @@
-**_DRAFT NOT YET FILLED OUT_**
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
-| [INSERT NAME] | [INSERT ROLE] |
+| Bonnie Wolfe | Product Manager |
+| Bukola Ogunleye | Product Manager |
+| Sarah Edwards | Product Manager |
+| Prakhar Singh | UI/UX Designer |
+| Ethan Strominger | Development |
