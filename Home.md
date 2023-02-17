@@ -37,11 +37,11 @@ You can access our [project one sheet here](https://www.hackforla.org/assets/pdf
   - The guide gets a leadership review
   - The is published on our website 
 - You can look at our comprehensive set of slide presentations on how to start working on a guide:
-   - Part 1: [What is a Guide & Picking Your First Guide](https://docs.google.com/presentation/d/1WvHkRja7McjraE-QIjMSPluEOwBbLhFletlCYnzGLb0/edit#slide=id.g150d6ff717d_1_193)
-   - Part 2: [Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided](https://docs.google.com/presentation/d/1XWY-OMiomzpKw_aCL1JkdgAhqpgGDZ2bu_XuReTO1zw/edit#slide=id.g150e30fd48b_0_443)
-   - Part 3: [Gathering Examples With Slack](https://docs.google.com/presentation/d/1-Kg7yLRXsdGo4Ln8L-WiunOOO3Uc7TuXvH5afcp3AKQ/)
-   - Part 4: [Connecting with Other Teams & Moving the Conversation Forward](https://docs.google.com/presentation/d/15WxdSc_YFVLdytCZ-SxZaWPt8y6-OQTxJb8dcppZHVE/)
-   - Part 5: [Making a Special Issue + Last Check w/ Org Rep](https://docs.google.com/presentation/d/1egg1WUxIt9lz4mFXiR7OeKb6dTz-5HCxi5Ai8uEL4Ps/)
+   - [What is a Guide & Picking Your First Guide](https://docs.google.com/presentation/d/1WvHkRja7McjraE-QIjMSPluEOwBbLhFletlCYnzGLb0/edit#slide=id.g150d6ff717d_1_193)
+   - Gathering Examples Part 1: [Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided](https://docs.google.com/presentation/d/1XWY-OMiomzpKw_aCL1JkdgAhqpgGDZ2bu_XuReTO1zw/edit#slide=id.g150e30fd48b_0_443)
+   - Part 2: [Gathering Examples With Slack](https://docs.google.com/presentation/d/1-Kg7yLRXsdGo4Ln8L-WiunOOO3Uc7TuXvH5afcp3AKQ/)
+   - Part 3: [Connecting with Other Teams & Moving the Conversation Forward](https://docs.google.com/presentation/d/15WxdSc_YFVLdytCZ-SxZaWPt8y6-OQTxJb8dcppZHVE/)
+   - Part 4: [Making a Special Issue + Last Check w/ Org Rep](https://docs.google.com/presentation/d/1egg1WUxIt9lz4mFXiR7OeKb6dTz-5HCxi5Ai8uEL4Ps/)
 
 #### What is the difference between a Process and Practice?
 - A Process has a defined set of instructions for how to execute something from beginning to end.
