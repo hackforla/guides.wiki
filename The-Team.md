@@ -4,4 +4,5 @@
 | Bukola Ogunleye | Product Manager |
 | Sarah Edwards | Product Manager |
 | Prakhar Singh | UI/UX Designer |
-| Ethan Strominger | Development |
+| Ethan Strominger | Developer |
+| Shawn Wong | Product Manager |
