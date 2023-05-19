@@ -1,0 +1,33 @@
+# How to Gather Examples
+The following slide decks will guide you though the process of gathering examples, for your issue, from Hack for LA teams while teaching you how teams use GitHub & Slack.
+
+
+Use this deck Part 1: [Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided](https://docs.google.com/presentation/d/1XWY-OMiomzpKw_aCL1JkdgAhqpgGDZ2bu_XuReTO1zw/edit#slide=id.g150e30fd48b_0_443)
+ and when you have completed the actives specified inside, paste this text into a comment on your issue
+
+```
+- [ ] completed Part 1: Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided
+```
+Use this deck Part 1.5: [How to Use Github Search](https://docs.google.com/presentation/d/1M2f2Q9vefNAzQ4lvcw13x-7McPbrb8NZIVFgJUrefzE/edit?usp=sharing) and when you have completed the actives specified inside, paste this text into a comment on your issue
+
+```
+- [ ] completed Part 1.5: How to Use Github Search
+```
+
+Use this deck Part 2: [Gathering Examples With Slack](https://docs.google.com/presentation/d/1-Kg7yLRXsdGo4Ln8L-WiunOOO3Uc7TuXvH5afcp3AKQ/) and when you have completed the actives specified inside, paste this text into a comment on your issue
+
+```
+- [ ] completed Part 2: Gathering Examples With Slack
+```
+
+Use this deck Part 3: [Connecting with Other Teams & Moving the Conversation Forward](https://docs.google.com/presentation/d/15WxdSc_YFVLdytCZ-SxZaWPt8y6-OQTxJb8dcppZHVE/) and when you have completed the actives specified inside, paste this text into a comment on your issue
+
+```
+- [ ] completed Part 3: Connecting with Other Teams & Moving the Conversation Forward
+```
+
+Use this deck Part 4: [Making a Special Issue + Last Check w/ Org Rep](https://docs.google.com/presentation/d/1egg1WUxIt9lz4mFXiR7OeKb6dTz-5HCxi5Ai8uEL4Ps/) and when you have completed the actives specified inside, paste this text into a comment on your issue
+
+```
+- [ ] completed Part 4: Making a Special Issue + Last Check w/ Org Rep
+```
