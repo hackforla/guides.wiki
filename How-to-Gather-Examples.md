@@ -8,6 +8,8 @@ Use this deck Part 1: [Gathering Examples With Github: Wiki, Issues, Project Boa
 ```
 - [ ] completed Part 1: Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided
 ```
+Remove the 'status: needs GitHub examples' label from your issue.
+
 Use this deck Part 1.5: [How to Use Github Search](https://docs.google.com/presentation/d/1M2f2Q9vefNAzQ4lvcw13x-7McPbrb8NZIVFgJUrefzE/edit?usp=sharing) and when you have completed the activities specified inside, paste this text into a comment on your issue
 
 ```
