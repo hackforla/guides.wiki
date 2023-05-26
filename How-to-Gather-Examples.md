@@ -26,8 +26,8 @@ Use this deck Part 3: [Connecting with Other Teams & Moving the Conversation For
 - [ ] completed Part 3: Connecting with Other Teams & Moving the Conversation Forward
 ```
 
-Use this deck Part 4: [Making a Special Issue + Last Check w/ Org Rep](https://docs.google.com/presentation/d/1egg1WUxIt9lz4mFXiR7OeKb6dTz-5HCxi5Ai8uEL4Ps/) and when you have completed the actives specified inside, paste this text into a comment on your issue
+Use this deck Part 4: [Making Example Issues + Last Check w/ Org Rep](https://docs.google.com/presentation/d/1egg1WUxIt9lz4mFXiR7OeKb6dTz-5HCxi5Ai8uEL4Ps/) and when you have completed the actives specified inside, paste this text into a comment on your issue
 
 ```
-- [ ] completed Part 4: Making a Special Issue + Last Check w/ Org Rep
+- [ ] completed Part 4: Making Example Issues + Last Check w/ Org Rep
 ```
