@@ -34,4 +34,4 @@ Use this deck Part 4: [Making Example Issues + Last Check w/ Org Rep](https://do
 - [ ] completed Part 4: Making Example Issues + Last Check w/ Org Rep
 ```
 
-Move the issue to the next milestone, Create Guide
+Move the issue to the next milestone, How to Create a Guide
