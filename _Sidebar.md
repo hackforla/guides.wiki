@@ -16,4 +16,8 @@
 ## Our Output
 [Our Output](Our-Output)
 
+## Guide Issue Instructions
+[How to Gather Examples](How-to-Gather-Examples)
+[How to Create a Guide](How-to-Create-a-Guide)
+
 [Glossary](Glossary)
