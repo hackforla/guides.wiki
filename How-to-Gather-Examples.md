@@ -8,7 +8,10 @@ Use this deck Part 1: [Gathering Examples With Github: Wiki, Issues, Project Boa
 ```
 - [ ] completed Part 1: Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided
 ```
-Remove the 'status: needs GitHub examples' label from your issue.
+Remove the following labels from your issue as you complete them:
+- status 1.1 - needs wiki examples
+- status 1.2 - needs issues examples
+- status 1.3 - needs project board examples
 
 Use this deck Part 1.5: [How to Use Github Search](https://docs.google.com/presentation/d/1M2f2Q9vefNAzQ4lvcw13x-7McPbrb8NZIVFgJUrefzE/edit?usp=sharing) and when you have completed the activities specified inside, paste this text into a comment on your issue
 
@@ -21,6 +24,8 @@ Use this deck Part 2: [Gathering Examples With Slack](https://docs.google.com/pr
 ```
 - [ ] completed Part 2: Gathering Examples With Slack
 ```
+Remove the following label from your issue:
+- status 1.4 - needs slack examples
 
 Use this deck Part 3: [Connecting with Other Teams & Moving the Conversation Forward](https://docs.google.com/presentation/d/15WxdSc_YFVLdytCZ-SxZaWPt8y6-OQTxJb8dcppZHVE/) and when you have completed the activities specified inside, paste this text into a comment on your issue
 
