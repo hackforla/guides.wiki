@@ -3,4 +3,4 @@
 | Bonnie Wolfe | Product Manager |
 | Sarah Edwards | Product Manager |
 | Ethan Strominger | Developer |
-| Shawn Wong | Product Manager |
+| Rhoda Michael | UX Researcher/Designer |
