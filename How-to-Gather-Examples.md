@@ -14,14 +14,15 @@ Copy the following block of instructions into a new comment on your issue and se
 ```
 Use this deck Part 1: [Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided](https://docs.google.com/presentation/d/1XWY-OMiomzpKw_aCL1JkdgAhqpgGDZ2bu_XuReTO1zw/edit#slide=id.g150e30fd48b_0_443)
 
+Remove the following labels from your issue as you complete them:
+- [ ] status 1.1 - needs wiki examples
+- [ ] status 1.2 - needs issues examples
+- [ ] status 1.3 - needs project board examples
+
 Congrats you have completed Part 1: Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided
-- [ ] Remove the `Phase:1 - Gther Examples Solo` label
 - [ ] Go to [Gather Examples, Use GitHub Search](https://github.com/hackforla/guides/wiki/How-to-Gather-Examples#use-github-search and copy the next steps, into the next comment.] completed Part 1: Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided
 ```
-Remove the following labels from your issue as you complete them:
-- status 1.1 - needs wiki examples
-- status 1.2 - needs issues examples
-- status 1.3 - needs project board examples
+
 
 ### Use Github Search
 Use this deck Part 1.5: [How to Use Github Search](https://docs.google.com/presentation/d/1M2f2Q9vefNAzQ4lvcw13x-7McPbrb8NZIVFgJUrefzE/edit?usp=sharing) and when you have completed the activities specified inside, paste this text into a comment on your issue
