@@ -1,7 +1,8 @@
 # How to Gather Examples
 The following slide decks will guide you though the process of gathering examples, for your issue, from Hack for LA teams while teaching you how teams use GitHub & Slack.
 
-Confirm that your issue is properly labeled. When you start gathering examples, your issue should have the following labels:
+**Confirm that your issue is properly labeled. **
+When you start gathering examples, your issue should have the following labels:
 - TG: Phase 1 - Gather Examples Solo
 - TG: status 1.1 - needs wiki examples
 - TG: status 1.2 - needs issues examples
