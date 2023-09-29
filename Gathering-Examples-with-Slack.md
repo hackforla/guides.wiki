@@ -6,8 +6,8 @@ Remove the following labels from your issue as you complete them:
 - [ ] status: needs slack examples
 - [ ] Phase: 1 - Gather Examples Solo
 
-Congrats you have completed Part 2: Gathering Examples with Slack
+Congrats! You have completed Part 2: Gathering Examples with Slack
 - [ ] Go to [Phase 2 - Gather Examples Collaboratively] and copy the next steps, into the next comment.
 ```
 
-The next step is [Phase 2 - Gather Examples Collaboratively].
+The next step is [Phase 2 - Gather Examples Collaboratively](https://github.com/hackforla/guides/wiki/Phase-2-%E2%80%90-Gather-Examples-Collaboratively).
