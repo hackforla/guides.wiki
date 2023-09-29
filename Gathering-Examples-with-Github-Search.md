@@ -9,5 +9,3 @@ Congrats! You have completed part 1.5: How to Use Github Search.
 ```
 
 The next step in Gathering Examples is [Gathering Examples with Slack](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Slack).
-
-End of phase 1, please click link to schedule your interview.
