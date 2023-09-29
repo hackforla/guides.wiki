@@ -9,14 +9,10 @@ If you need the admin team to help you find further examples in the google drive
 Use this deck Part 4: [Making Example Issues + Last Check w/ Org Rep](https://docs.google.com/presentation/d/1egg1WUxIt9lz4mFXiR7OeKb6dTz-5HCxi5Ai8uEL4Ps/)
 
 Remove the following labels from your issue as you complete them:
-- [ ] Phase: 2 - Gather Examples Collaborative
-- [ ] Any other labels added in phase 2
+- [ ] status: needs examples (if added)
+- [ ] status: check with admin (if added)
 
 Congrats! You have completed Part 4: Making Example Issues & Last Check with Admin
-
-Add the labels:
-- [ ] Phase: 3 - Drafting a Guide
-- [ ] status: 3.1 needs draft
 ```
 
-You have now reached the end of the Gather Examples process. The guides team is still working on guidance for future steps. More information on this process will be linked here when the new guidance is complete.
+The next step is [Completing the Gather Examples Process](https://github.com/hackforla/guides/wiki/Completing-the-Gather-Examples-Process).
