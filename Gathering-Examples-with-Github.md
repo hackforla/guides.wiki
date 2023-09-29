@@ -10,3 +10,5 @@ Remove the following labels from your issue as you complete them:
 Congrats you have completed Part 1: Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided
 - [ ] Go to [Gather Examples, Use GitHub Search](https://github.com/hackforla/guides/wiki/How-to-Gather-Examples#use-github-search) and copy the next steps, into the next comment.] completed Part 1: Gathering Examples With Github: Wiki, Issues, Project Board, Resources Provided
 ```
+
+The next step in Gathering Examples is [Gathering Examples with Github Search](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Github-Search)
