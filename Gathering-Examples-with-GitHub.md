@@ -1,7 +1,7 @@
 ### Purpose
 This step will:
 - Give you a basic introduction to using GitHub at Hack for LA
-- Teach you to find examples in a team's wiki, GitHub issues, and project boards
+- Teach you to navigate a team's wiki, GitHub issues, and project boards
 
 ### Instructions
 Copy the following block of instructions into the 'Tasks' section in your issue and select the green ```'Update Comment'``` button to update the description. Follow the instructions in the set of checkboxes you just created.
