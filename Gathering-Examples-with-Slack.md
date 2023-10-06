@@ -21,3 +21,5 @@ Follow the instructions from the slide deck Part 2: [Gathering Examples With Sla
 End of phase 1, please click link to schedule your interview. Do not continue on to phase 2.
 
 The next step is [Phase 2 - Gather Examples Collaboratively](https://github.com/hackforla/guides/wiki/Phase-2-%E2%80%90-Gather-Examples-Collaboratively).
+
+You are currently in [Phase 1 - Gather Examples Solo](https://github.com/hackforla/guides/wiki/How-to-Gather-Examples:-Solo).
