@@ -1,4 +1,5 @@
-### Task Overview You will use the GitHub search function to search for examples in Hack for LA repos that you did not find while checking the issues, project boards, and wikis of individual teams. 
+### Task Overview 
+You will use the GitHub search function to search for examples in Hack for LA repos that you did not find while checking the issues, project boards, and wikis of individual teams. 
 
 When finished with this deck, you should know: 
 - When it's useful to use GitHub search 
