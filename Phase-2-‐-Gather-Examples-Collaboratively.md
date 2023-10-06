@@ -6,8 +6,8 @@ These instructions assume you have completed [Phase 1 - Gather Examples Solo](ht
 
 ### Setup
 Add the following labels to your issue: 
-- Phase: 2 - Gather Examples Collaborative
-- status: 2.1 - needs communication with teams
+- ```Phase: 2 - Gather Examples Collaborative```
+- ```status: 2.1 - needs communication with teams```
 
 At this point, there should be no other phase or status labels on your issue. 
 
