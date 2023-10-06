@@ -15,7 +15,7 @@ When you start gathering examples, your issue should have the following labels:
 ## Overview
 To see an Overview of the entire guide-making process, see the slide deck [How to Make a Guide: Overview](https://docs.google.com/presentation/d/1JTf5oZ70DwvAEd5_Tco-spgvmdsiYVu2kgd9tAyIuws/edit?usp=sharing).
 
-The steps in Gathering Examples: Solo are listed below:
+The steps in **Gathering Examples: Solo** are listed below:
 1. [Gathering Examples with Github](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Github) (start here - open in a new tab)
 2. [Gathering Examples with Github Search](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Github-Search)
 3. [Gathering Examples with Slack](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Slack)
