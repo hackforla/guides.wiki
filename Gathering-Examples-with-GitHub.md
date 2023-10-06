@@ -17,3 +17,5 @@ Follow the instructions from the slide deck Part 1: [Gathering Examples With Git
 ```
 
 The next step is [Gathering Examples with GitHub Search](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Github-Search)
+
+You are currently in [Phase 1 - Gather Examples Solo](https://github.com/hackforla/guides/wiki/How-to-Gather-Examples:-Solo).
