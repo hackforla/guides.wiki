@@ -1,6 +1,7 @@
 ### Task Overview
 You will search a team's slack channels and channel files to find examples for your guide issue.
-When finished with this deck, you should know:
+
+When finished with this task, you will know:
 - Where to find a team's slack channel
 - How to access slack channel files
 - How to document your findings without losing access to them later
