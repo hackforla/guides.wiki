@@ -1,3 +1,12 @@
+### Task Overview
+You will search a team's slack channels and channel files to find examples for your guide issue.
+When finished with this deck, you should know:
+- Where to find a team's slack channel
+- How to access slack channel files
+- How to document your findings without losing access to them later
+
+
+### Instructions
 Copy the following block of instructions into the 'Tasks' section in your issue and select the green 'Update Comment' button to update the description. Follow the instructions in the set of checkboxes you just created.
 ```
 - [ ] **Gathering Examples with Slack**
