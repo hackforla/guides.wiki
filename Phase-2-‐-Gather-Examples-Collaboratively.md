@@ -15,6 +15,6 @@ At this point, there should be no other phase or status labels on your issue.
 To see an Overview of the entire guide-making process, see the slide deck [How to Make a Guide: Overview](https://docs.google.com/presentation/d/1JTf5oZ70DwvAEd5_Tco-spgvmdsiYVu2kgd9tAyIuws/edit?usp=sharing).
 
 The steps in **Gather Examples: Collaborative** are listed below:
-1. [Connecting with Other Teams](https://github.com/hackforla/guides/wiki/Connecting-with-Other-Teams).
+1. [Connecting with Other Teams](https://github.com/hackforla/guides/wiki/Connecting-with-Other-Teams). (start here - open in a new tab)
 2. [Making Example Issues & Last Check with Admin](https://github.com/hackforla/guides/wiki/Making-Example-Issues--and-Last-Check-with-Admin)
 3. [Completing the Gather Examples Step](https://github.com/hackforla/guides/wiki/Completing-the-Gather-Examples-Process)
