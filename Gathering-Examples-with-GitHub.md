@@ -1,7 +1,9 @@
-### Purpose
-This step will:
-- Introduce you to using GitHub at Hack for LA
-- Teach you to navigate a team's wiki, GitHub issues, and project boards
+### Task Overview
+In this step, you will look through each team's GitHub wiki, issues, and project boards to find examples for your guides. 
+When finished with this task you will know:
+- Where to find a team's wiki, issues tab, and project boards
+- How to navigate these resources to find examples
+- How to document your findings in your guide issue
 
 ### Instructions
 Copy the following block of instructions into the 'Tasks' section in your issue and select the green ```'Update Comment'``` button to update the description. Follow the instructions in the set of checkboxes you just created.
