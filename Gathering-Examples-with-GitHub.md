@@ -1,6 +1,6 @@
 ### Purpose
 This step will:
-- Give you a basic introduction to using GitHub at Hack for LA
+- Introduce you to using GitHub at Hack for LA
 - Teach you to navigate a team's wiki, GitHub issues, and project boards
 
 ### Instructions
