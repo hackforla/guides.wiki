@@ -6,11 +6,11 @@ The following instructions assume you have already picked a guide and assigned y
 
 ### Confirm That Your Issue is Properly Labelled
 When you start gathering examples, your issue should have the following labels:
-- Phase 1 - Gather Examples Solo
-- status 1.1 - needs wiki examples
-- status 1.2 - needs issues examples
-- status 1.3 - needs project board examples
-- status 1.4 - needs slack examples
+- ```Phase 1 - Gather Examples Solo```
+- ```status 1.1 - needs wiki examples```
+- ```status 1.2 - needs issues examples```
+- ```status 1.3 - needs project board examples```
+- ```status 1.4 - needs slack examples```
 
 ## Overview
 To see an Overview of the entire guide-making process, see the slide deck [How to Make a Guide: Overview](https://docs.google.com/presentation/d/1JTf5oZ70DwvAEd5_Tco-spgvmdsiYVu2kgd9tAyIuws/edit?usp=sharing).
