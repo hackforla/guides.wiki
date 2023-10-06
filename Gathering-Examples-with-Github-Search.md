@@ -18,4 +18,6 @@ Follow the instructions from the slide deck Part 1.5: [How to Use Github Search]
     - [ ] Go to [Gather Examples with Slack] 
 ```
 
-The next step in Gathering Examples is [Gathering Examples with Slack](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Slack).
+The next step in Gathering Examples is [Gathering Examples with Slack](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Slack). 
+
+You are currently in [Phase 1 - Gather Examples Solo](https://github.com/hackforla/guides/wiki/How-to-Gather-Examples:-Solo).
