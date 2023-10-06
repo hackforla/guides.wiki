@@ -4,7 +4,7 @@ This step will:
 
 
 ### Instructions
-Copy the following block of instructions into a new comment on your issue and select the green Comment button to create the comment. Follow the instructions in the comment you just created.
+Copy the following block of instructions into the 'Tasks' section in your issue and select the green 'Update Comment' button to update the description. Follow the instructions in the set of checkboxes you just created.
 
 ```
 - [ ] **Gathering Examples with Github Search**
