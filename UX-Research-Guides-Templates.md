@@ -48,4 +48,4 @@ Currently, we are creating those templates in these issues
 
 
 ---
-[Research Home page](https://github.com/hackforla/internship/guides/Research)
+[Research Home page](https://github.com/hackforla/guides/wiki/Research)
