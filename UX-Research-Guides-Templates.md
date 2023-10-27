@@ -22,12 +22,12 @@
 - [TWE: Template: Interview Recording Tracking Sheet](https://docs.google.com/spreadsheets/d/1aeUFd5tZQoJCriTzJc2L-L0KS7sXmwhveewb1dviX3I/template/preview)
 - [TWE: Template: Interview Matrix Analysis](https://docs.google.com/spreadsheets/d/14oYsDizKCsGN9gxw0wAlZvrrvbSul-INAtcxlOf7row/template/preview)
 #### Issue Templates
-- [Research: Roadmap](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research%2C+feature%3A+roadmap%2C+milestone%3A+missing%2C+role%3A+UI%2FUX+research%2C+size%3A+0.50pt&template=research--roadmap.md&title=TWE%3A+Research+Roadmap+%5Bname+of+type%5D) The start of a new roadmap
-- [Research: Setup Structure](https://github.com/hackforla/internship/issues/new?assignees=&labels=epic%2C+feature%3A+research%2C+milestone%3A+missing%2C+p-feature%3A+wiki%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--setup-structure.md&title=TWE%3A+Research+Structure+for+%5Bname+of+research%5D) The prework before a new research plan
-- [Research: Create Roadmap Details](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research%2C+feature%3A+roadmap%2C+milestone%3A+missing%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--create-roadmap-details.md&title=TWE%3A+Research%3A+Create+Roadmap+Details+for+RP%5B%23%23%23%5D) Updating details of an existing roadmap
-- [Research: Research Plan](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+board+%2F+google+drive+%2F+tools%2C+feature%3A+missing%2C+feature%3A+research+plan%2C+milestone%3A+missing%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--research-plan.md&title=TWE%3A+Create+Research+Plan+for+RP%5B%23%23%23%5D) The start of a new research plan
-- [Research: Update](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research+audits%2C+role%3A+UI%2FUX+research%2C+size%3A+1pt&template=research--update.md&title=Update+%5BReplace+with+RP+and+the+number+e.g.%2C+RP008%5D%3A+%5Bname+of+research%5D) Guides you through updating the wiki with the research project info
-- [Research: Create Interview Roll Call and Session Table](https://github.com/hackforla/internship/issues/new?assignees=&labels=feature%3A+research%2C+feature%3A+roll+call+%2F+session+table%2C+milestone%3A+missing%2C+Participant+Type%3A+missing%2C+Research+000%3A+missing%2C+role%3A+UI%2FUX+research%2C+size%3A+0.25pt&template=research--create-interview-roll-call-and-session-table.md&title=TWE%3A+IS%5BReplace+YY%5D%3A+RP%5BReplace+000%5D%3A+%5BReplace+TYPE+OF+PARTICIPANT%5D+%5BReplace+TYPE+OF+INTERVIEW%5D+Interview+Roll+Call+and+Session+Table%3A+Create) Create a spreadsheet to track interview sessions, including interviewers, interviewees, customized script links, and interview date and times.
+- [Research: Roadmap]() The start of a new roadmap
+- [Research: Setup Structure]() The prework before a new research plan
+- [Research: Create Roadmap Details]() Updating details of an existing roadmap
+- [Research: Research Plan]() The start of a new research plan
+- [Research: Update]() Guides you through updating the wiki with the research project info
+- [Research: Create Interview Roll Call and Session Table]() Create a spreadsheet to track interview sessions, including interviewers, interviewees, customized script links, and interview date and times.
 
 ### Hack for LA and TWE Guides (all wip)
 * [Template: Conducting a Peer Review](https://github.com/hackforla/UI-UX/wiki/How-to-Conduct-a-Peer-Review)
@@ -35,7 +35,7 @@
 * [Guide: How to Present Your Work (UX Research) ](https://github.com/hackforla/UI-UX/issues/24)
 * [Guide: HOW TO - WRITE A RESEARCH PLAN](https://docs.google.com/document/d/1ovSBNVkuizZD2EMOE2w522_x-sOAzQBEheMqfPWmQKk/edit#heading=h.c8tc614ce3iu)
 * Research Plan Template [preview](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/preview) | [copy](https://docs.google.com/document/d/1lTmjiAzSwiUOFD4f4eGs0WGktaqZ6ogx_fiXhP7oR9U/copy)
-*  [ TWE: Naming Convention for Research Participants and UX Researchers](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744/edit?usp=share_link)
+* [ TWE: Naming Convention for Research Participants and UX Researchers](https://docs.google.com/spreadsheets/d/1z7rj27ypy9ypzL5F_Dy3zwn8KkXPVPpc5aiG3vay744/edit?usp=share_link)
 
 ### External Resources
 * [Code for America Guide on Qualitative Research](https://info.codeforamerica.org/qualitative-research)
