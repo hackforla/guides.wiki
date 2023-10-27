@@ -10,4 +10,4 @@
   - [Project Board filtered by UI/UX research label]
 
 
-
+This page is a work in progress, and is informed by the structure on the intership project https://github.com/hackforla/internship/wiki/Research
