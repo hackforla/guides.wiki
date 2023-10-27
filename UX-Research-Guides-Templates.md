@@ -3,8 +3,10 @@
 
 ### TWE UX Research Guides & Templates
 #### Wiki Templates
-- [WIKI Template for Research Plan](https://github.com/hackforla/internship/wiki/research-wiki-template)
-- [WIKI Template for Research Roadmap](https://github.com/hackforla/internship/wiki/research-roadmap-wiki-template)
+- WIKI Template for Research Plan
+  - Example: [TWE WIKI Template for Research Plan](https://github.com/hackforla/internship/wiki/research-wiki-template)
+- WIKI Template for Research Roadmap
+  - Example: [TWE WIKI Template for Research Roadmap](https://github.com/hackforla/internship/wiki/research-roadmap-wiki-template)
 #### Google Doc Templates
 - Report Template
   - Example: [TWE: Template: Report Template](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/template/preview)
