@@ -22,12 +22,13 @@
 - [TWE: Template: Interview Recording Tracking Sheet](https://docs.google.com/spreadsheets/d/1aeUFd5tZQoJCriTzJc2L-L0KS7sXmwhveewb1dviX3I/template/preview)
 - [TWE: Template: Interview Matrix Analysis](https://docs.google.com/spreadsheets/d/14oYsDizKCsGN9gxw0wAlZvrrvbSul-INAtcxlOf7row/template/preview)
 #### Issue Templates
-- [Research: Roadmap]() The start of a new roadmap
-- [Research: Setup Structure]() The prework before a new research plan
-- [Research: Create Roadmap Details]() Updating details of an existing roadmap
-- [Research: Research Plan]() The start of a new research plan
-- [Research: Update]() Guides you through updating the wiki with the research project info
-- [Research: Create Interview Roll Call and Session Table]() Create a spreadsheet to track interview sessions, including interviewers, interviewees, customized script links, and interview date and times.
+Currently, we are creating those templates in these issues
+- Issue [Research: Roadmap](https://github.com/hackforla/guides/issues/142) The start of a new roadmap
+- Issue [Research: Setup Structure](https://github.com/hackforla/guides/issues/143) The prework before a new research plan
+- Issue [Research: Create Roadmap Details](https://github.com/hackforla/guides/issues/144) Updating details of an existing roadmap
+- Issue [Research: Research Plan](https://github.com/hackforla/guides/issues/145) The start of a new research plan
+- Issue [Research: Update](https://github.com/hackforla/guides/issues/146) Guides you through updating the wiki with the research project info
+- Issue [Research: Create Interview Roll Call and Session Table](https://github.com/hackforla/guides/issues/147) Create a spreadsheet to track interview sessions, including interviewers, interviewees, customized script links, and interview date and times.
 
 ### Hack for LA and TWE Guides (all wip)
 * [Template: Conducting a Peer Review](https://github.com/hackforla/UI-UX/wiki/How-to-Conduct-a-Peer-Review)
