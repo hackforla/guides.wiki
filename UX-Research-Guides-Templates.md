@@ -19,10 +19,14 @@
   - Example:[TWE: Template: Interview Instructions](https://docs.google.com/document/d/1YKJZHejAAvX19NfPh1AKC4k3CuX0nrJQq9N3BXBAB2U/template/preview)
   - Example:[TWE: Template: Interview Summary Template](https://docs.google.com/document/d/1luEGeQCJEXX3p2li4ZL7UbPa1mwjc7X0Tnxh6Yhkfr8/template/preview)
 #### Google Sheet Templates
-- [TWE: Template: Generic Spreadsheet](https://docs.google.com/spreadsheets/d/1yK7U_waj1xfx3KcdQ10uyaLvWCSVVpqLMLHvWonDWL4/template/preview)
-- [TWE: Template: Interview Session Roll Call Spreadsheet](https://docs.google.com/spreadsheets/d/1dmJJLaBDBiZWy4-dmdxG3XqP4OemR5aJTOScD_GsoLc/template/preview)
-- [TWE: Template: Interview Recording Tracking Sheet](https://docs.google.com/spreadsheets/d/1aeUFd5tZQoJCriTzJc2L-L0KS7sXmwhveewb1dviX3I/template/preview)
-- [TWE: Template: Interview Matrix Analysis](https://docs.google.com/spreadsheets/d/14oYsDizKCsGN9gxw0wAlZvrrvbSul-INAtcxlOf7row/template/preview)
+- Template: Generic Spreadsheet
+  - [TWE: Template: Generic Spreadsheet](https://docs.google.com/spreadsheets/d/1yK7U_waj1xfx3KcdQ10uyaLvWCSVVpqLMLHvWonDWL4/template/preview)
+- Template: Interview Session Roll Call Spreadsheet
+  - [TWE: Template: Interview Session Roll Call Spreadsheet](https://docs.google.com/spreadsheets/d/1dmJJLaBDBiZWy4-dmdxG3XqP4OemR5aJTOScD_GsoLc/template/preview)
+- Template: Interview Recording Tracking Sheet
+  - [TWE: Template: Interview Recording Tracking Sheet](https://docs.google.com/spreadsheets/d/1aeUFd5tZQoJCriTzJc2L-L0KS7sXmwhveewb1dviX3I/template/preview)
+- Template: Interview Matrix Analysis
+  - [TWE: Template: Interview Matrix Analysis](https://docs.google.com/spreadsheets/d/14oYsDizKCsGN9gxw0wAlZvrrvbSul-INAtcxlOf7row/template/preview)
 #### Issue Templates
 Currently, we are creating those templates in these issues
 - Issue [Research: Roadmap](https://github.com/hackforla/guides/issues/142) The start of a new roadmap
