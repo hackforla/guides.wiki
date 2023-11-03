@@ -17,7 +17,7 @@
 [Our Output](Our-Output)
 
 ## Guide Issue Instructions
-- [How to Gather Examples](How-to-Gather-Examples)
+- [How to Gather Examples](How-to-Gather-Examples:-Solo)
 - [How to Draft a Guide](How-to-Draft-a-Guide)
 - [Peer Reviews for Guides](Peer-Reviews-for-Guides)
 - [Submitting Your Guide for Leadership Review](Submitting-Your-Guide-for-Leadership-Review)
