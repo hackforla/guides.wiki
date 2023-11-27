@@ -24,7 +24,9 @@ This page will house all the research done by the [ ] team.  It's currently a wo
   - Response Sheet
 
 ## Issue Links
-- [All research issues excluding research plans] - Example from [Internship project](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aclosed+label%3A%22role%3A+UI%2FUX+research%22+-label%3A%22feature%3A+RP1%22+-label%3A%22feature%3A+RP2%22+-label%3A%22feature%3A+RP3%22+-label%3A%22feature%3A+RP4%22+-label%3A%22feature%3A+RP5%22+-label%3A%22feature%3A+RP6%22+-label%3A%22feature%3A+RP7%22)
+- [All research issues excluding research plans] 
+   - Example from [Internship project](https://github.com/hackforla/internship/issues?q=is%3Aissue+is%3Aclosed+label%3A%22role%3A+UI%2FUX+research%22+-label%3A%22feature%3A+RP1%22+-label%3A%22feature%3A+RP2%22+-label%3A%22feature%3A+RP3%22+-label%3A%22feature%3A+RP4%22+-label%3A%22feature%3A+RP5%22+-label%3A%22feature%3A+RP6%22+-label%3A%22feature%3A+RP7%22)
+- [ ] [All issues with research labels (no exclusions)](https://github.com/hackforla/guides/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+user+research%22)
 
 ---
 ### Related Wiki Pages
