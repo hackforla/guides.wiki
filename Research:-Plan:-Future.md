@@ -1,0 +1,25 @@
+### Future Research
+
+### Issues (Research not yet started or issues made for)
+#### WIKI audit
+links to pages on the wiki we are reviewing
+
+#### Setup
+
+#### Interview prep
+
+#### Interviews
+
+#### Data collection and preprocessing
+
+#### Data analysis and synthesis
+
+#### Reporting and dissemination
+
+### Future Cohorts
+Research not yet started
+
+---
+### Related Wiki Pages
+- [Research Home page](Research)
+- [Research Output Overview](https://github.com/hackforla/guides/wiki/Research-Output-Overview)
