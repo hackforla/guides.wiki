@@ -1,6 +1,6 @@
 - [[Research Output Overview]]
   - Research Overviews by: [Participant type]
-  - Research Plan by Process: [Current Research]
+  - Research Plan by Process: [Current Research](https://github.com/hackforla/guides/wiki/Research:-Plan:-By-Process:-Current-Research)
   - Research Plan by Process: [Future Research]
   - Research Plan by Number: [All Research Plans]
 - [[Google Drive, Research Folder]]
