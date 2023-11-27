@@ -6,7 +6,7 @@ This page will house all the research done by the [ ] team.  It's currently a wo
 
 ## Research Plan By Status 
 - [Current Research](https://github.com/hackforla/guides/wiki/Research:-Plan:-By-Process:-Current-Research)
-- [Future Research](https://github.com/hackforla/guides/wiki/Research:-Plan:-Future)
+- [Future Research](https://github.com/hackforla/guides/wiki/Editing-Research:-Plan:-By-Process:-Future)
 
 ** To track the issue template making, please visit [guides: Research: Outstanding items for Research Plans] - this should link to a spreadsheet.  See [Internship Example](https://docs.google.com/spreadsheets/d/1EYACJCWPRNp-ybnBuiYwrxMLcW9Lh8BtdVup5h3e9EY/edit?usp=share_link)
 
