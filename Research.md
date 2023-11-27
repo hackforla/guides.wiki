@@ -7,7 +7,7 @@
 - [UX Research Guides and Templates for the Guides Team](UX-Research-Guides-Templates)
 - [Research Glossary]
 - Project Board (where you can find issues)
-  - [Project Board filtered by UI/UX research label]
+  - [Project Board filtered by UI/UX research label](https://github.com/hackforla/guides/projects/1?card_filter_query=label%3A%22feature%3A+user+research%22)
 
 
-This page is a work in progress, and is informed by the structure on the intership project https://github.com/hackforla/internship/wiki/Research
+This page is a work in progress, and is informed by the structure of the internship project https://github.com/hackforla/internship/wiki/Research
