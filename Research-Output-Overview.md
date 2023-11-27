@@ -15,8 +15,9 @@ This page will house all the research done by the [ ] team.  It's currently a wo
 
 
 ## Consent Process
-- [Hack for LA Internship Program Disclosure - Reply requested](https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo)
-- [Hack for LA Internship Program Additional Disclosure - Reply requested](https://docs.google.com/document/d/1oZ9MFTkVF4D28MzTp8FqPcUCA-WODO2MgQRspgQilx8)
+- Examples
+  - [Hack for LA Internship Program Disclosure - Reply requested](https://docs.google.com/document/d/1fvZ-SpEfYzu-GaRAOyemi5Gn5pCfkoncBtejAOuqYCo)
+  - [Hack for LA Internship Program Additional Disclosure - Reply requested](https://docs.google.com/document/d/1oZ9MFTkVF4D28MzTp8FqPcUCA-WODO2MgQRspgQilx8)
 - Consent form 1 edit | view
   - Response Sheet
 - Consent form 2 edit | view
