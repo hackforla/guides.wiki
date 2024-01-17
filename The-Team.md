@@ -6,6 +6,7 @@ Sarah Edwards | PM | linkedin.com/in/sarah-edwards-61b078207
 Rhoda Michael | UX Designer/Researcher | linkedin.com/in/rhodamichael
 Claire Wang | PM | linkedin.com/in/zhengchun-claire-wang
 Ethan Strominger | Software Engineering | linkedin.com/in/ethan-strominger
+Ayma Rahman | PM | linkedin.com/in/ayma-rahman
 
 ### Former Team Members
 Name | Role | LinkedIn
