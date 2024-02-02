@@ -1,0 +1,20 @@
+### [Type Name] Research assets
+
+#### Roadmap
+* Placeholder for roadmap link
+
+#### Individual research plans
+* Placeholder for Research Plan Wiki Page
+* Placeholder for Research Plan Wiki Page
+
+### Consent
+* Add links to consent assets
+
+### Related but under a different overview
+- Research Plan Wiki Page
+
+
+---
+Related Wiki Pages
+* [Research Home page](https://github.com/hackforla/guides/wiki/Research)
+* [Research Output Overview](https://github.com/hackforla/guides/wiki/Research-Output-Overview)
