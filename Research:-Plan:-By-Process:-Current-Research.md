@@ -6,7 +6,7 @@
 links to pages on the wiki we are reviewing
 
 #### Setup
-
+[RP001: Guide Creators Research](https://github.com/hackforla/guides/wiki/RP001:-Guide-Creators-Research-Overview
 #### Interview prep
 
 #### Interviews
