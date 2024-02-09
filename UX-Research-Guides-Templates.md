@@ -13,7 +13,7 @@
   - Example: [TWE: Template: Report Template](https://docs.google.com/document/d/16GP2QU_41dOBBadLUxEurdHh3FjzbkRMKTScr66pSIQ/template/preview)
 - [Guides: Template: Research Roadmap](https://docs.google.com/document/d/1k53Rut2QKrOZqJzwOSXOTp8gF9Puwpv183XuvYRTkTA/template/preview)
 - [Guides: Template: Research Plan](https://docs.google.com/document/d/1I28sKoaplbqHd_2B6KeXRs5IRC9KcQ9ukVC_wUbQua0/template/preview)
-- [Guides: Template: How to Use the Research Plan](https://docs.google.com/document/d/1HSkZoetI4rxa-w4-GWhm5CAR9FxMzVnZf4vILYHrYic/template/preview)(https://docs.google.com/document/d/1Cwc0w4ZPUI8989w3jU8BW2LzLK_Tl5gHdI0VxN5ej0o/preview)
+- [Guides: Template: How to Use the Research Plan](https://docs.google.com/document/d/1HSkZoetI4rxa-w4-GWhm5CAR9FxMzVnZf4vILYHrYic/template/preview)
 - Interview Instructions
   - Example:[TWE: Template: Interview Instructions](https://docs.google.com/document/d/1YKJZHejAAvX19NfPh1AKC4k3CuX0nrJQq9N3BXBAB2U/template/preview)
   - Example:[TWE: Template: Interview Summary Template](https://docs.google.com/document/d/1luEGeQCJEXX3p2li4ZL7UbPa1mwjc7X0Tnxh6Yhkfr8/template/preview)
