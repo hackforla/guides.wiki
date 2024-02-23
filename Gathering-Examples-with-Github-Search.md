@@ -15,7 +15,7 @@ Copy the following block of instructions into the 'Tasks' section in your issue 
 Follow the instructions from the slide deck Part 1.5: [How to Use Github Search](https://docs.google.com/presentation/d/1M2f2Q9vefNAzQ4lvcw13x-7McPbrb8NZIVFgJUrefzE/edit?usp=sharing)
   - [ ] Complete the activities inside the deck
   - Congrats! You have completed part 1.5: How to Use Github Search. 
-    - [ ] Go to [Gather Examples with Slack](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Slack) 
+    - [ ] Go to [Gather Examples with Slack](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Slack) and copy it below
 ```
 
 The next step in Gathering Examples is [Gathering Examples with Slack](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Slack). 
