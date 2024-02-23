@@ -16,7 +16,7 @@
 - [Guides: Template: How to Use the Research Plan](https://docs.google.com/document/d/1HSkZoetI4rxa-w4-GWhm5CAR9FxMzVnZf4vILYHrYic/template/preview)
 - Interview Instructions
   - Example:[TWE: Template: Interview Instructions](https://docs.google.com/document/d/1YKJZHejAAvX19NfPh1AKC4k3CuX0nrJQq9N3BXBAB2U/template/preview)
-  - Example:[TWE: Template: Interview Summary Template](https://docs.google.com/document/d/1luEGeQCJEXX3p2li4ZL7UbPa1mwjc7X0Tnxh6Yhkfr8/template/preview)
+- [Guides: Template: Interview Summary](https://docs.google.com/document/d/1qsHWoGPeFS12Iv1gtfMKrq56BE_b4-3GcL0oFDKKf-E/template/preview)
 #### Google Sheet Templates
 - Template: Generic Spreadsheet
   - Example: [TWE: Template: Generic Spreadsheet](https://docs.google.com/spreadsheets/d/1yK7U_waj1xfx3KcdQ10uyaLvWCSVVpqLMLHvWonDWL4/template/preview)
