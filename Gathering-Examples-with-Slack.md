@@ -16,7 +16,7 @@ Follow the instructions from the slide deck Part 2: [Gathering Examples With Sla
     - [ ] status: needs slack examples
     - [ ] Phase: 1 - Gather Examples Solo
   - Congrats! You have completed Part 2: Gathering Examples with Slack
-    - [ ] Go to [Phase 2 - Gather Examples Collaboratively](https://github.com/hackforla/guides/wiki/Phase-2-%E2%80%90-Gather-Examples-Collaboratively) and copy the next steps, into the next comment.
+    - [ ] Go to [Phase 2 - Gather Examples Collaboratively](https://github.com/hackforla/guides/wiki/Phase-2-%E2%80%90-Gather-Examples-Collaboratively) and copy and copy it below
 ```
 
 End of phase 1, please click link to schedule your interview. Do not continue on to phase 2.
