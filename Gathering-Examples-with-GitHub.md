@@ -15,7 +15,7 @@ Follow the instructions from the slide deck Part 1: [Gathering Examples With Git
      - [ ] status: needs issues examples
      - [ ] status: needs project board examples
   - Congrats you have completed Part 1: Gathering Examples With GitHub: Wiki, Issues, Project Board, Resources Provided
-     - [ ] Go to [Gather Examples, Use GitHub Search](https://github.com/hackforla/guides/wiki/How-to-Gather-Examples#use-github-search) and copy the next steps, into the next comment.
+     - [ ] Go to [Gather Examples, Use GitHub Search](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Github-Search) and copy the next steps, into the next comment.
 ```
 
 The next step is [Gathering Examples with GitHub Search](https://github.com/hackforla/guides/wiki/Gathering-Examples-with-Github-Search)
