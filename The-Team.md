@@ -4,9 +4,9 @@ Name | Role | LinkedIn
 Bonnie Wolfe | HfLA Executive Director / Product and Agile Coach | linkedin.com/in/bonnieawolfe
 Sarah Edwards | PM | linkedin.com/in/sarah-edwards-61b078207
 Rhoda Michael | UX Designer/Researcher | linkedin.com/in/rhodamichael
-Claire Wang | PM | linkedin.com/in/zhengchun-claire-wang
 Ethan Strominger | Software Engineering | linkedin.com/in/ethan-strominger
 Ayma Rahman | PM | linkedin.com/in/ayma-rahman
+Mary Gabrielian | PM | linkedin.com/in/mary-gabrielian-604a49224/
 
 ### Former Team Members
 Name | Role | LinkedIn
@@ -44,3 +44,4 @@ Steven Ogbonna | PM | linkedin.com/in/steve-ogbonna
 Murna Isaac | PM | linkedin.com/in/murna-isaac-5b2027162
 Shawn Wong | PM | linkedin.com/in/shawnwyts
 Sarah (Colby) Levine | PM | linkedin.com/in/sarah-levine-sustainableinnovation/
+Claire Wang | PM | linkedin.com/in/zhengchun-claire-wang
