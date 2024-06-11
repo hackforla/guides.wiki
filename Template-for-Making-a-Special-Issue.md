@@ -20,7 +20,8 @@ Hack for LA Communities of practice ([Insert Your CoP and any others related]) n
 [```] <- delete brackets when making your issue
 
 ### Resources
-[Hack for LA logo](https://github.com/hackforla/product-managment/projects/2#card-51755660)
+[Hack for LA logo]
+![HfLA logo](https://user-images.githubusercontent.com/37763229/103038336-0a112600-4523-11eb-975e-25b942f7bc2e.png)
 
 #### Ideal Example of a Communication Guide
 [insert an example if one exists]
