@@ -6,8 +6,8 @@ These links should be checked monthly and any new guides added, or discuss with 
 - [Design-Systems] - Design Systems is no longer an active project
 - [Engineering](https://github.com/hackforla/engineering/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F3+)
 - [Marketing](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F3+)
-- [DevOps]
+- [DevOps](https://github.com/hackforla/ops/issues?q=is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F3+)
 - [Product](https://github.com/hackforla/product-management/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F3+)
 - [Revenue/Fundraising](https://github.com/hackforla/revenue/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F3+)
 - [UI/UX](https://github.com/hackforla/UI-UX/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F3+)
-- [Admin](https://github.com/hackforla/admin/issues?q=is%3Aopen+is%3Aissue+-project%3Ahackforla%2F3+-label%3A%22Feature%3A+Guide%22)
+- [Admin](https://github.com/hackforla/admin/issues?q=is%3Aissue+-project%3Ahackforla%2F3+label%3A%22feature%3A+guide+creation%22+)
