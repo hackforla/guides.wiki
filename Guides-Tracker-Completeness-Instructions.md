@@ -7,6 +7,7 @@ These links should be checked monthly and any new guides added, or discuss with 
 - [Design-Systems] - Design Systems is no longer an active project
 - Engineering
   - [old](https://github.com/hackforla/engineering/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F3+)
+  - [new](https://github.com/hackforla/engineering/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F58+)
 - Marketing
   - [old](https://github.com/hackforla/marketing/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F3+)
   - [new](https://github.com/hackforla/data-science/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide%22+-project%3Ahackforla%2F58)
@@ -18,7 +19,7 @@ These links should be checked monthly and any new guides added, or discuss with 
   - [new](https://github.com/hackforla/product-management/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F58+)
 - Revenue/Fundraising
   - [old](https://github.com/hackforla/revenue/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F3+)
-  - [new]((https://github.com/hackforla/revenue/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F58+)
+  - [new](https://github.com/hackforla/revenue/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F58+)
 - UI/UX
   - [old](https://github.com/hackforla/UI-UX/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F3)
   - [new](https://github.com/hackforla/UI-UX/issues?q=is%3Aopen+is%3Aissue+label%3A%22feature%3A+guide+creation%22+-project%3Ahackforla%2F58+)  
