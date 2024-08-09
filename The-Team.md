@@ -4,6 +4,7 @@ Name | Role | LinkedIn
 Bonnie Wolfe | HfLA Executive Director / Product and Agile Coach | linkedin.com/in/bonnieawolfe
 Sarah Edwards | PM | linkedin.com/in/sarah-edwards-61b078207
 Jesus Diaz | PM | linkedin.com/in/jessethecleric
+France C | PM | linkedin.com/in/france-chan-dpt
 Rhoda Michael | UX Designer/Researcher | linkedin.com/in/rhodamichael
 Ethan Strominger | Software Engineering | linkedin.com/in/ethan-strominger
 
