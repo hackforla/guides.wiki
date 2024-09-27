@@ -16,7 +16,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 Accept your Google Drive invite to access the [shared folder](Ihttps://drive.google.com/drive/folders/1LAE_-KUd72u7vTBOTwU1Rz83rTCbeWB_?usp=sharing).
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1iUZOgQwXI-6Ljh3_00_tOxFoyjjurUGnJ5lenAl1AGg/edit?usp=sharing) and inform PM after you have done so.
 1. Review the [Glossary](https://github.com/hackforla/guides/wiki/Glossary).
-1. Attend our weekly meetings on M-W-F at 7:30AM PST / 4:30 PM WAT.
+1. Attend our weekly meetings on Friday at 7:30AM PST / 4:30 PM WAT.
 
 
 ***
