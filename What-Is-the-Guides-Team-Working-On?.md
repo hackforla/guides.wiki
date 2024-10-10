@@ -24,6 +24,8 @@ There are a number of phases involved in creating a Guide. Each phase is noted i
 
 The wiki pages tell you what to do for each step in a phase. HOW to accomplish this is outlined in a series of slide decks. 
 
+The best way to understand the process is to pick a guide issue and try to work on making a guide. 
+
 ### Current Status of Slide Decks and Wiki Pages
 **Phase 1 & 2 Gather Examples and Overview** 
 
@@ -33,7 +35,7 @@ Up until this point, the Guides team has primarily focused on the Gather Example
 HOWEVER
 
 
-These slide decks have not been updated since we moved guide issues to knowledgebase-content, nor has it been tested as an actual set of presentations. They will need to be revisited when the transition of guide issues is complete to fix any outdated information. 
+These slide decks have not been updated since we moved guide issues to knowledgebase-content, nor has it been tested as an actual set of presentations. They will need to be revisited when the transition of guide issues is complete to fix any outdated information. You could make an endless number of updates to these slide decks and never feel finished with them, the point is not perfection, it is 'testable.' More tweaks will need to be made after the workshops run. 
 
 **Phase 3 - Writing a Guide**
 
@@ -49,3 +51,23 @@ These guides were updated in 2023, but will need to be reviewed and edited to re
 [How to Gather Examples: Solo](https://github.com/hackforla/guides/wiki/How-to-Gather-Examples:-Solo) - this is the first wiki page someone would encounter when creating a Guide. 
 
 # UX Research - Guides Team Workshops
+Once the guide issues have been transferred to knowledgebase-content and enough of them are up to snuff, the goal is to run a pilot workshop where new Hack for LA volunteers try to make a guide over a series of workshops. Each presentation in the Gather Examples: Solo series will be delivered as a Zoom workshop, and volunteers will be tracked on their progress throughout the workshop so we can identify what's working and what isn't with the presentations.
+
+Rhoda is our UX research lead - she was developing the research roadmap and research plans. It's a collaborative process, however, because the PMs are heavily involved in deciding what we are trying to figure out and what questions are most important. Here are the broad strokes of the process, as I understand it:
+
+- We are (or were, as of my departure from the team) waiting on finalized templates from the Internship team. There are a number of issues in our repository copied from them that deal with UX research, but we cannot finish fixing the templates we need until they've made all of the appropriate changes. Bonnie should know the most about this, but you could also consider reaching out to the Internship team directly. 
+
+- Once we have copied their new templates, we also need to set up a wiki structure to store our research, and Rhoda needs to fill out the templates with her research plans. We have a research roadmap already though I'm not sure how much it will change. 
+
+- There's also the issue of recruitment. This includes the rest of the UX research team who will be working under Rhoda, a PM to manage the workshops, and the workshop participants themselves (at least 10). 
+
+We discussed launching the workshops to coincide with an influx of new Hack for LA volunteers. This may be in January, or in May/June at the end of the academic year. 
+
+### Resources
+[Guides Team UI/UX Research Issues](https://github.com/hackforla/guides/issues?q=is%3Aopen+is%3Aissue+label%3A%22role%3A+UI%2FUX+research%22) - this includes a lot of the template issues we created
+
+[Guides Team Research Folder](https://drive.google.com/drive/folders/1XaL0dUgKzd8P1LZv3RVniQ3SX9UaP3MN?usp=drive_link) - this includes templates, the research folder structure, and roadmaps
+
+[Guides: Research Roadmap: Guide Creators](https://docs.google.com/document/d/1LxogvFvyQCw4ZR-dCPxV6GfWILkbbcmIGjRs6aEtGFE/edit?usp=sharing) - our completed Research Roadmap for the workshop
+
+[Internship Team: Research Output Overview](https://github.com/hackforla/internship/wiki/Research-Output-Overview)
