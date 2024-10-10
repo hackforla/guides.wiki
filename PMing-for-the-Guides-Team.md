@@ -87,11 +87,15 @@ If an issue can be broken down into discrete tasks that take at least 2-3 hours 
 The guides team is always recruiting PMs so that volunteer PMs in time zones across the globe always have a project time that's accessible to them. 
 
 **UI/UX**
+
 It's not a high priority, but the Guides team is looking for a UI designer to clean up our style guides, make our presentations pretty, and design a new logo for us. We haven't had a UI designer on the team in close to 2 years. 
 
-UX Research: Rhoda is our UX Research lead, reach out to her when the team is prepared to focus on Research again. Eventually, the rest of her team will need to be recruited. 
+**UX Research** 
+
+Rhoda is our UX Research lead, reach out to her when the team is prepared to focus on Research again. Eventually, the rest of her team will need to be recruited. 
 
 **Engineering / DevOps**
+
 The Guides team typically doesn't handle this stuff ourselves so we don't really recruit for these roles. 
 
 ### Onboarding
