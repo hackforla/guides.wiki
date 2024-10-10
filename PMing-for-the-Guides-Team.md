@@ -63,6 +63,8 @@ Overview of Columns on this Board:
 
 - Done: closed issues. 
 
+There are many issues on this board that are no longer relevant simply because they're so old. I'd consider putting a process in place to close old issues so the team can focus on the most immediate priorities. 
+
 ### [P: Guides: Knowledgebase Content Tracker](https://github.com/orgs/hackforla/projects/40/views/1)
 This board tracks Guides in the Knowledgebase-content repo. If it is not a guide, it probably does not belong here.
 
@@ -71,4 +73,44 @@ This board exists to give the Guides team a sense of where each Guide is in the 
 ### [P: Guides: Tracker of Issues in COPs](https://github.com/orgs/hackforla/projects/58/views/1)
 This board tracks ALL of the guide issues, not just the ones in the COPs. The columns on this board are currently a mess because they are a legacy of the previous guides tracker. That tracker was meant as a more externally-focused board for the HfLA community's use rather than the Guides team's. Once all of the issues have been transferred to the KB-C repo, you might decide that this board is obsolete, or have a different discussion on how to best organize it. 
 
+### Other General Things
+Document everything like there's a chance that tomorrow the entire team could be wiped out, and someone else has to pick up where you left off without being able to contact anyone. Make notes of progress and decisions made in the issues themselves and communicate there whenever possible. Slack is great, but anything stored there disappears after 3 months.
+
+When someone on the team needs access to a file, never request access to that file directly. Bring it up in a comment of an issue, or raise it with Bonnie during the meeting. The problem is not 'access to this particular file,' it's whether you might not have access to something that you should. So by working it out with someone who can see where that file exists, you can get the right permissions and hopefully avoid future issues.
+
+If an issue can be broken down into discrete tasks that take at least 2-3 hours on their own, create an epic instead. Turn each task into its own issue linked to that epic. 
+
 ## Recruitment, Onboarding, and Offboarding
+### Recruitment
+**PMs**
+
+The guides team is always recruiting PMs so that volunteer PMs in time zones across the globe always have a project time that's accessible to them. 
+
+**UI/UX**
+It's not a high priority, but the Guides team is looking for a UI designer to clean up our style guides, make our presentations pretty, and design a new logo for us. We haven't had a UI designer on the team in close to 2 years. 
+
+UX Research: Rhoda is our UX Research lead, reach out to her when the team is prepared to focus on Research again. Eventually, the rest of her team will need to be recruited. 
+
+**Engineering / DevOps**
+The Guides team typically doesn't handle this stuff ourselves so we don't really recruit for these roles. 
+
+### Onboarding
+New volunteers interested in the Guides team should reach out to the PM lead over Slack (this is the instruction given in our wiki, so make sure it's up-to-date with the appropriate lead). The PM lead should respond with a short description of the guides team, what we're working on, and the responsibilities for the role we're recruiting for. I'd recommend coming up with a template for this.
+
+It's also good practice to ask if they're shopping around for different teams and are just looking to sit in on an initial meeting, or if they've decided on the Guides team and can be onboarded immediately. 
+
+If they're a PM, most of the information needed for Onboarding can be found in the [PM roster](https://docs.google.com/spreadsheets/d/1mDMUAZchhpCSMU9D9i5jkQU172_90cZ9rr_5l-4rZlM/edit?usp=sharing), so much of the onboarding process can be done ahead of time if you're short on hands at the meeting.
+
+Ideally, the lead PM handles running the meeting while another PM completes the onboarding process with the new volunteer, so interruptions on time are limited to when Bonnie needs to add them to 1Password. 
+
+Start new volunteers with small tasks to get a sense for their familiarity with GitHub and their ability to get work done quickly and efficiently. If there's nothing that jumps out for them to work on, ask them to work on a guide!
+
+### Offboarding
+**Ghosting**
+
+If someone ghosts, the standard procedure for removing them from the team is outlined in [Offboarding and Team Members Cleanup](https://github.com/hackforla/guides/issues/91). This includes reminders for updates over a period of several weeks, in case they had a temporary interruption in their ability to contribute to the team. After about four weeks, they will be removed. If they want to return to Hack for LA at another time, they can be re-onboarded. 
+
+### Resources
+[Onboard & Offboard: Product](https://github.com/hackforla/guides/issues/92) is the issue for Onboarding and Offboarding all team members. When someone joins or leaves the team, copy the appropriate template to a new comment and add their name to the top of it.
+
+When team members are offboarded, they should still maintain read access to most things, but not write access. 
