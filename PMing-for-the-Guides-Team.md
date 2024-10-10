@@ -45,5 +45,30 @@ If you are meeting on a one-time basis, keep the meeting minutes in the same iss
 Instructions for Creating New Meetings can be found in [Zoom Setup](https://docs.google.com/spreadsheets/d/15P3MYyNQ7Xn0pqdrTynDDipjrLl5LCN9xHVLhk9SWa8/edit?usp=sharing). Essentially, the process boils down to finding a time when no other team is using a Zoom room, putting your own meeting down, and creating the invite through the Zoom account. I would check with Bonnie if you're doing this though, as you'll likely also need to add the meeting time to VRMS. 
 
 ## Managing the Project Boards
+Our primary project boards are:
+
+### [P: Guides: Project Boards](https://github.com/orgs/hackforla/projects/81/views/1) 
+All of the work that the Guides team does lives here. Any issue you create that is not a guide should go on this board. 
+
+Overview of Columns on this Board:
+- Weekly Tasks: things to address weekly (roughly)
+
+- Ice Box: issues with dependencies - these issues cannot be resolved until their dependency is dealt with. When the dependency is resolved, the label is removed and the issue is added to the prioritized backlog
+
+- Prioritized Backlog: most new issues created will go here. The backlog is prioritized because it should be organized by Milestone - you can drag cards around on the board to arrange them in the correct order.
+
+- In Progress: issues should only be here if someone on the team is actively working on them. If nobody is working on them, or no progress has been made in the past 2 weeks, reach out to the assignee using the template in Offboarding & Team Members cleanup. If it's been over a month, unassign them from the issue and return it to the prioritized backlog. 
+
+- Questions/Review: this work has been completed by someone on the team, and is waiting for review from the PM lead or Bonnie.
+
+- Done: closed issues. 
+
+### [P: Guides: Knowledgebase Content Tracker](https://github.com/orgs/hackforla/projects/40/views/1)
+This board tracks Guides in the Knowledgebase-content repo. If it is not a guide, it probably does not belong here.
+
+This board exists to give the Guides team a sense of where each Guide is in the guide-making process. New guide issues should be added to the 'Needs to be Triaged' column. From there, they will most likely be sorted into the 'Prioritized Backlog' column, unless they are ready for review. 
+
+### [P: Guides: Tracker of Issues in COPs](https://github.com/orgs/hackforla/projects/58/views/1)
+This board tracks ALL of the guide issues, not just the ones in the COPs. The columns on this board are currently a mess because they are a legacy of the previous guides tracker. That tracker was meant as a more externally-focused board for the HfLA community's use rather than the Guides team's. Once all of the issues have been transferred to the KB-C repo, you might decide that this board is obsolete, or have a different discussion on how to best organize it. 
 
 ## Recruitment, Onboarding, and Offboarding
