@@ -1,9 +1,10 @@
 
 Please read through the recruitment process to be prepared for what comes next
 
-#### Eligibiltiy
+#### Eligibility
 
-- You must be within the required legal period to start the OPT volunteering
+- You must be authorized for post-completion OPT (NOT  pre-completion OPT or STEM OPT Extension)
+- You must be within the required legal period to start the OPT volunteering (90 days before you complete your degree, but no later than 60 days after you complete your degree)
 - You must be available for 20 hours per week for a minimum of 1 month and up to 12 months
   - You MUST complete at least 1 month even if you are offered another job after starting
 - You MUST be able to attend the Guides team meeting every Friday from 7:30 AM to 9:00 AM PST
