@@ -13,7 +13,7 @@ Please read through the recruitment process to be prepared for what comes next
 #### Familiarize Yourself with the Project
 
 - Read the Hack for [LA Guides Team – FAQs for New Members](https://docs.google.com/document/d/1Bh_aofLhSd1mnhAHOApBIXlpUeON29X4JzMM0z1uIFU/edit?tab=t.0) document if you haven't already
-- Read through the WIKI
+- Read through this WIKI
 
 #### Appear for the Interview
 
