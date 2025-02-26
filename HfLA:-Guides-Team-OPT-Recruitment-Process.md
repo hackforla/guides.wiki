@@ -17,6 +17,9 @@ Please read through the recruitment process to be prepared for what comes next
 
 #### Appear for the Interview
 
+- The interviews will be conducted on Fridays
 - We will ask you a few questions to determine your eligibility for the role
 - You will get a chance to ask questions
-- We will let you know if you have been selected and provide the offer letter
+- We will make a decision and let you know by 1PM PST the following Monday
+  - If you are selected, we will attach the offer letter with the email
+- 
