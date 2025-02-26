@@ -7,7 +7,7 @@ Please read through the recruitment process to be prepared for what comes next
 
 #### Reserve Your Interview Spot
 
-- Use the recruitment interview Calendar to Book One of the Two Open Slots
+- Use the recruitment interview calendar to book one of the two open slots
 - Please use the notes to indicate which role you are interested in
 
 #### Familiarize Yourself with the Project
