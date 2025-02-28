@@ -4,7 +4,7 @@ This page is a work in progress, please check back later for updated guidance.
 
 Make sure your guide issue has the label 'Drafting a Guide'
 
-Use the document, [How to Format a Guide - WIP](https://docs.google.com/document/d/1-8gmeC-wnfM8C8fVvmTP1BLA2WfNjKH_XJrHB1OAV6Q/edit) to format your guide. When completed, paste this text into a comment in your guide issue.
+Use the document, [How to Format a Guide - WIP](https://docs.google.com/document/d/1-8gmeC-wnfM8C8fVvmTP1BLA2WfNjKH_XJrHB1OAV6Q/preview) to format your guide. When completed, paste this text into a comment in your guide issue.
 ```
 - [ ] completed How to Format a Guide - WIP
 ```
