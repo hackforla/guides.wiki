@@ -4,7 +4,7 @@ Please read through the recruitment process to be prepared for what comes next
 #### Eligibility
  You must
 - be authorized for post-completion OPT (NOT pre-completion OPT or STEM OPT Extension)
-- independently confirm that the OPT is directly related to your major area of study
+- independently confirm with your school that the OPT is directly related to your major area of study
 - be within the required legal period to start the OPT volunteering (no later than 60 days after you complete your degree)
 - be available for 20 hours per week for a minimum of 1 month and up to 12 months
   - complete at least 1 month even if you are offered a paid employment by another entity after starting this engagement with HackforLA
