@@ -7,8 +7,8 @@
 - [Guides: Open Role for: Product Manager](https://github.com/hackforla/guides/issues/171) to read more about the role to see if it is of interest to you.
 
 ### Do you qualify?
-If you qualify, and you are interested, you can [book your interview slot on our OPT recruitment calendar](https://calendar.app.google/pg16A5SKpqR55DDm9). The slots are first come, first served.  There will only be two available, every Friday until the role is filled.
-If you don't qualify now, and you are interested in future opportunities that you might qualify for, please fill out this form:
+- If you qualify, and you are interested, you can [book your interview slot on our OPT recruitment calendar](https://calendar.app.google/pg16A5SKpqR55DDm9). The slots are first come, first served.  There will only be two available, every Friday until the role is filled.
+- If you don't qualify now, and you are interested in future opportunities that you might qualify for, please fill out [the OPT Volunteer Interest form](https://docs.google.com/forms/d/e/1FAIpQLSf9AN_2aACfHg-npBNFU1HiWEEy9c-kra1HQ7WD42WIOrq5Aw/viewform):
 
 ### Selection process
 The interviews will be conducted on Fridays. If both candidates get selected in the first round, we will send out an email letting them know, with the offer letter, on the following Monday. 
