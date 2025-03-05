@@ -25,6 +25,6 @@ You must
 #### Appear for the Interview
 - The interviews will be conducted on Fridays until the role is filled
 - We will ask you a few questions about your educational/work background
-- You will get a chance to ask questions
+- You will get a chance to ask questions about the project
 - We will make a decision and let you know via an email by 1PM PST the following Monday
   - If you are selected, we will attach the offer letter with the email
