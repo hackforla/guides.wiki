@@ -15,11 +15,6 @@ You must
   - attend Zoom meetings with your camera on
   - share your screen when requested
 
-#### Receive the Recruitment Email
-
-- You will only receive a recruitment email if you have filled out the [Offer Letter Interest List](https://docs.google.com/forms/d/e/1FAIpQLSf9AN_2aACfHg-npBNFU1HiWEEy9c-kra1HQ7WD42WIOrq5Aw/viewform)
-  * **Please DO NOT forward this email to anyone else**
-
 #### Reserve Your Interview Spot
 - Use the recruitment interview calendar to book one of the two open slots
 
