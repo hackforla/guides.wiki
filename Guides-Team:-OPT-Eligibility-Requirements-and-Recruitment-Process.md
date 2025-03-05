@@ -23,7 +23,7 @@ You must
 - Read through this WIKI
 
 #### Appear for the Interview
-- The interviews will be conducted on Fridays
+- The interviews will be conducted on Fridays until the role is filled
 - We will ask you a few questions about your educational/work background
 - You will get a chance to ask questions
 - We will make a decision and let you know via an email by 1PM PST the following Monday
