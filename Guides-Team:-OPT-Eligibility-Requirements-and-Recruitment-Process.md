@@ -8,7 +8,7 @@ You must:
 - be authorized for post-completion OPT (NOT pre-completion OPT or STEM OPT Extension)
 - be within the required legal period to start the OPT volunteering (no later than 60 days after you complete your degree)
 - be available for 20 hours per week of unpaid volunteering, for a minimum of 3 months
-  - If you obtain paid employment from another entity before the three months expires.  We require you to complete at least the first month of volunteering, which can you do concurrently with your paid employment.
+  - If you obtain paid employment from another entity before the three months expires, we require you to complete at least the first month of volunteering, which can you do concurrently with your paid employment.  After the first month of volunteering, we only ask that you notify us of your departure date and update the issue you are working on to summarize what work you have completed.
 - have a good internet connection
 - have a relatively quiet workspace to attend meetings
 - be able to
