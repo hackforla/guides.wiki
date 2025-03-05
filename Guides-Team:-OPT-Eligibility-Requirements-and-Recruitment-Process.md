@@ -1,5 +1,5 @@
 
-Please read through the recruitment process to be prepared for what comes next
+Please review the Eligibility requirments
 
 #### Eligibility
 You must
@@ -7,7 +7,7 @@ You must
 - have confirmed with your school that the Product Manager role is directly related to your major area of study
 - be authorized for post-completion OPT (NOT pre-completion OPT or STEM OPT Extension)
 - be within the required legal period to start the OPT volunteering (no later than 60 days after you complete your degree)
-- be available for 20 hours per week for a minimum of 1 month and up to 12 months
+- be available for 20 hours per week of unpaid volunteering, for a minimum of 2 months
   - complete at least 1 month even if you are offered a paid employment by another entity after starting this engagement with HackforLA
 - have a good internet connection
 - have a relatively quiet workspace to attend meetings
