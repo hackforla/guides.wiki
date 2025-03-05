@@ -1,5 +1,5 @@
 
-Please review the Eligibility requirments
+Please review the Eligibility requirements
 
 #### Eligibility
 You must
