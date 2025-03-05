@@ -15,16 +15,4 @@ You must
   - attend Zoom meetings with your camera on
   - share your screen when requested
 
-#### Reserve Your Interview Spot
-- Use the recruitment interview calendar to book one of the two open slots
 
-#### Familiarize Yourself with the Project
-- Read the Hack for [LA Guides Team – FAQs for New Members](https://docs.google.com/document/d/1Bh_aofLhSd1mnhAHOApBIXlpUeON29X4JzMM0z1uIFU/edit?tab=t.0) document if you haven't already
-- Read through this WIKI
-
-#### Appear for the Interview
-- The interviews will be conducted on Fridays until the role is filled
-- We will ask you a few questions about your educational/work background
-- You will get a chance to ask questions about the project
-- We will make a decision and let you know via an email by 1PM PST the following Monday
-  - If you are selected, we will attach the offer letter with the email
