@@ -2,7 +2,7 @@
 Please review the Eligibility requirements
 
 #### Eligibility
-You must
+You must:
 - be able to attend the Guides team meeting every Friday from 7:30 AM to 9:00 AM PST
 - have confirmed with your school that the Product Manager role is directly related to your major area of study
 - be authorized for post-completion OPT (NOT pre-completion OPT or STEM OPT Extension)
