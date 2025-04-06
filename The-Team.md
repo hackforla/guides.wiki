@@ -4,7 +4,6 @@ Name | Role | LinkedIn
 Bonnie Wolfe | HfLA Executive Director / Product and Agile Coach | linkedin.com/in/bonnieawolfe
 Jesus Diaz | PM | linkedin.com/in/jessethecleric
 France C | PM | linkedin.com/in/france-chan-dpt
-Aditya Soni | PM | https://www.linkedin.com/in/adityasoni-/
 Rhoda Michael | UX Designer/Researcher | linkedin.com/in/rhodamichael
 
 ### Former Team Members
