@@ -47,3 +47,4 @@ Claire Wang | PM | linkedin.com/in/zhengchun-claire-wang
 Mary Gabrielian | PM | linkedin.com/in/mary-gabrielian-604a49224/
 Ayma Rahman | PM | linkedin.com/in/ayma-rahmanName	Role	LinkedIn
 Sarah Edwards | PM | linkedin.com/in/sarah-edwards-61b078207
+Aditya Soni | PM | https://www.linkedin.com/in/adityasoni-/
