@@ -7,7 +7,7 @@ France C | PM | linkedin.com/in/france-chan-dpt
 Rhoda Michael | UX Designer/Researcher | linkedin.com/in/rhodamichael
 
 ### People Currently working on Guides
-- [People currently working on a guide]https://docs.google.com/spreadsheets/d/1rszbSNM_6HJlNZBHOVixmFuDivxCiL7V27Sh9qaUfLE/edit?gid=2032152864#gid=2032152864
+- [People currently working on a guide]https://docs.google.com/spreadsheets/d/1rszbSNM_6HJlNZBHOVixmFuDivxCiL7V27Sh9qaUfLE/edit?gid=2032152864#gid=2032152864)
 
 ### Former Team Members
 Name | Role | LinkedIn
