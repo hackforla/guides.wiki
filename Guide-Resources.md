@@ -5,7 +5,7 @@ We are creating guides that will help future HfLA volunteers at Hack for LA and 
 ### Trackers
 
 #### Global Guide Project Board
-- [Tracker across all Communities of Practice](https://github.com/orgs/hackforla/projects/3): Search for a guide by using this global project board.  The Guides team uses this board to track progress of all the guides
+- [Tracker across all Communities of Practice](https://github.com/orgs/hackforla/projects/40/views/1): Search for a guide by using this global project board.  The Guides team uses this board to track progress of all the guides
 
 #### Need to understand a term we have used in our guidance?
 - [Glossary](https://github.com/hackforla/guides/wiki/Glossary)
