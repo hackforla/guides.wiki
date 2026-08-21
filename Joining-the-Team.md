@@ -10,8 +10,7 @@ Welcome to the Guides team! This guide will help get you up to speed on what you
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
 1. Read [Introduction to the Project](https://github.com/hackforla/guides/wiki) if you haven't already read it.  
-1. Join the [#Guides](https://hackforla.slack.com/archives/C028T9XU9S5) Slack channel and introduce yourself.
-1. Slack our PM [Sarah](https://hackforla.slack.com/team/U03KBU16APN) with your Gmail address.
+1. Join the [#Guides](https://hackforla.slack.com/archives/C028T9XU9S5) Slack channel and introduce yourself and send us your Gmail address.
 1. Accept the Google Calendar invite
 Accept your Google Drive invite to access the [shared folder](Ihttps://drive.google.com/drive/folders/1LAE_-KUd72u7vTBOTwU1Rz83rTCbeWB_?usp=sharing).
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1iUZOgQwXI-6Ljh3_00_tOxFoyjjurUGnJ5lenAl1AGg/edit?usp=sharing) and inform PM after you have done so.
